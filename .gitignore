@@ -279,11 +279,9 @@ TSWLatexianTemp*
 
 # large data files
 *.mat
-*.csv
 *.xlsx
 *.npy
 *.npy.gz
 
 *.txt
-*.pt
 
