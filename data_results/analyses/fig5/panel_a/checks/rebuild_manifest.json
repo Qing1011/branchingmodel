@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "target_r": 0.025,
+      "target_id": 1,
+      "run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5a_val30_grid21_20261202/runs/r0.025_id1",
+      "source_archive": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r0.025_id1_rmin0.01_pat30_20261130",
+      "status": "prepared"
+    },
+    {
+      "target_r": 2.0,
+      "target_id": 3009,
+      "run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5a_val30_grid21_20261202/runs/r2.0_id3009",
+      "source_archive": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r2.0_id3009_rmin0.01_pat30_20261130",
+      "status": "prepared"
+    }
+  ],
+  "archive": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202",
+  "new_simulations": 0
+}

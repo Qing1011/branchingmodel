@@ -1,0 +1,6 @@
+{
+  "calibration_bundle_sha256": "7d95a11b40af54b4c3dace901e89607049c0591fcd337e0a02ad8a622ddd5c87",
+  "calibrator_sha256": "780cb1a80a0df9fb5c7d0898e83cf3998372885193df29524926b4aec43c5f71",
+  "head_sha256": "929821411abd21055506118fe09b1c573561be795f0e43322e6e758648fb6dbf",
+  "recorded_before_independent_test_prediction": true
+}

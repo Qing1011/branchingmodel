@@ -1,0 +1,99 @@
+{
+  "test_outbreaks": 12600,
+  "predictions": 37800,
+  "methods": [
+    "original_temperature60",
+    "temperature120",
+    "wis120"
+  ],
+  "coverage_rows": 2079,
+  "outbreaks_per_condition": 200,
+  "new_test_data_used_for_calibration": false,
+  "identical_medians_across_methods": true,
+  "all_intervals_nested": true,
+  "all_test_counts_and_seed_namespaces_checked": true,
+  "calibration_freeze_sha256": "b7691a23d891fd5a679d0a5d7ac8e350f82f6cd6eec1f4cf26fb259aafa88310",
+  "summary": [
+    {
+      "method": "original_temperature60",
+      "R0": 1.5,
+      "n": 4200,
+      "coverage95": 0.9516666666666667,
+      "mean_wis_logr": 0.30412445345588746,
+      "rmse_logr": 0.6131492822152079,
+      "mean_interval95_width_logr": 2.4777894739780417
+    },
+    {
+      "method": "temperature120",
+      "R0": 1.5,
+      "n": 4200,
+      "coverage95": 0.9554761904761905,
+      "mean_wis_logr": 0.30463931555473917,
+      "rmse_logr": 0.6131492822152079,
+      "mean_interval95_width_logr": 2.5692836973430704
+    },
+    {
+      "method": "wis120",
+      "R0": 1.5,
+      "n": 4200,
+      "coverage95": 0.9595238095238096,
+      "mean_wis_logr": 0.2932113817926715,
+      "rmse_logr": 0.6131492822152079,
+      "mean_interval95_width_logr": 2.3155336064544634
+    },
+    {
+      "method": "original_temperature60",
+      "R0": 2.5,
+      "n": 4200,
+      "coverage95": 0.9369047619047619,
+      "mean_wis_logr": 0.25285565178028335,
+      "rmse_logr": 0.5158806091012296,
+      "mean_interval95_width_logr": 2.031010089021756
+    },
+    {
+      "method": "temperature120",
+      "R0": 2.5,
+      "n": 4200,
+      "coverage95": 0.9385714285714286,
+      "mean_wis_logr": 0.2529421896232002,
+      "rmse_logr": 0.5158806091012296,
+      "mean_interval95_width_logr": 2.049568526412399
+    },
+    {
+      "method": "wis120",
+      "R0": 2.5,
+      "n": 4200,
+      "coverage95": 0.9597619047619048,
+      "mean_wis_logr": 0.2408388284771183,
+      "rmse_logr": 0.5158806091012296,
+      "mean_interval95_width_logr": 1.898590051755487
+    },
+    {
+      "method": "original_temperature60",
+      "R0": 5.5,
+      "n": 4200,
+      "coverage95": 0.9423809523809524,
+      "mean_wis_logr": 0.18918733503272997,
+      "rmse_logr": 0.38428225572162183,
+      "mean_interval95_width_logr": 1.577800506493269
+    },
+    {
+      "method": "temperature120",
+      "R0": 5.5,
+      "n": 4200,
+      "coverage95": 0.9430952380952381,
+      "mean_wis_logr": 0.1892439897525762,
+      "rmse_logr": 0.38428225572162183,
+      "mean_interval95_width_logr": 1.5858089832132323
+    },
+    {
+      "method": "wis120",
+      "R0": 5.5,
+      "n": 4200,
+      "coverage95": 0.9702380952380952,
+      "mean_wis_logr": 0.17821135671596966,
+      "rmse_logr": 0.38428225572162183,
+      "mean_interval95_width_logr": 1.426949279001758
+    }
+  ]
+}

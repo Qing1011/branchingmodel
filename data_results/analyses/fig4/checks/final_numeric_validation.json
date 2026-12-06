@@ -1,0 +1,13 @@
+{
+  "test_outbreaks": 12600,
+  "methods": 3,
+  "outbreaks_per_condition": 200,
+  "coverage_counts_independently_recomputed": 2079,
+  "all_wilson_intervals_match_scipy": true,
+  "maximum_wilson_difference": 2.220446049250313e-16,
+  "identical_prediction_means_across_methods": true,
+  "calibration_artifacts_unchanged_since_freeze": true,
+  "cross_validation_uses_only_existing_120": true,
+  "baseline_git_status": "clean",
+  "all_passed": true
+}

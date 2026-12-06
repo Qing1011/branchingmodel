@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "finished_utc": "2026-12-04T21:26:52.919984+00:00",
+  "files": {
+    "results/predictor_freeze.json": "09cf639f6459422c4bc4a482c82c2cb5c6a304590a2bc67ea609accb4f2573f9",
+    "results/wis_calibrator.json": "5d6856ac5a60caccad4c78eba983ed64df123ba97bde539fc2b308fd61a30b10",
+    "results/test_evaluation_wis.json": "7ccf12306c6fa122f87fde4b74391ef8ab8fcdfc4b30809b772958c411e9cf94",
+    "results/compare_boxplot_wis.csv": "54fc6e7dc2599c6a7dd4336c242d801fcb1b196fd65fbe83787e0900c4e1c09b",
+    "models/wis_scale.pt": "941b3b1846a58271a9059a9baf066de9d26db54e94c362115dfaa7187d23668b"
+  },
+  "encoder_retrained": false,
+  "test_used_for_calibration": false
+}

@@ -1,0 +1,64 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7408304709278496,
+        -0.31246057470892713
+      ],
+      [
+        -0.31246057470892713,
+        1.8732916745454298
+      ]
+    ],
+    "T_cal": [
+      0.9722238114557158,
+      0.9722238114557158
+    ],
+    "a": [
+      0.01637351957903427,
+      -0.0011480841234581683
+    ],
+    "alpha": 5.990639196515814,
+    "b": [
+      1.0051944083722717,
+      1.0025234613435825
+    ],
+    "epi_median": 0.0012822010665651334,
+    "rho": -0.26523638936574045
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.5211064713877052,
+      "r_pre": 0.8016395584205841
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/checkpoints/det_tv_jhu56_seedc_x2271_m10_tau0_a006_0125_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibration_bundle": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12806938/head/calibration.npz",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12806938/head/frozen_head.json",
+    "method": "temperature_export",
+    "predictor_id": "642540be79f47e645d9c5f79dd0fd94e1e0080d6a99581e4b7b5dfb5627df309"
+  }
+}

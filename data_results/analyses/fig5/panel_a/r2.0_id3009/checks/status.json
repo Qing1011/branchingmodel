@@ -1,0 +1,172 @@
+{
+  "stage": "complete",
+  "updated_utc": "2026-12-03T05:01:22Z",
+  "training": {
+    "status": "passed",
+    "n_training": 5040,
+    "n_checkpoint_selection": 630,
+    "validation_per_r": 30,
+    "max_epochs": 200,
+    "patience": 30,
+    "epochs_completed": 133,
+    "selected_epoch": 103,
+    "validation_log_r_mse": 0.19656830790518837,
+    "validation_log_r_rmse": 0.44336024619398207,
+    "validation_log_r_R2": 0.9511269993508111,
+    "cpu_reload_validation_mse": 0.196568672818361,
+    "maximum_cpu_mps_log_prediction_difference": 4.217028617858887e-05,
+    "training_epoch_seconds_total": 3314.780898715835,
+    "checkpoint_sha256": "027bf8e02cb4f5183e94085f75f7c218ded7816696f7d6ffe459ef279c8d7b81",
+    "by_training_r": [
+      {
+        "true_r": 0.025,
+        "n": 30,
+        "log_r_mse": 0.11191293597221375
+      },
+      {
+        "true_r": 0.033,
+        "n": 30,
+        "log_r_mse": 0.05848659574985504
+      },
+      {
+        "true_r": 0.05,
+        "n": 30,
+        "log_r_mse": 0.04131944105029106
+      },
+      {
+        "true_r": 0.067,
+        "n": 30,
+        "log_r_mse": 0.06931352615356445
+      },
+      {
+        "true_r": 0.1,
+        "n": 30,
+        "log_r_mse": 0.06602783501148224
+      },
+      {
+        "true_r": 0.133,
+        "n": 30,
+        "log_r_mse": 0.055736325681209564
+      },
+      {
+        "true_r": 0.2,
+        "n": 30,
+        "log_r_mse": 0.05091577768325806
+      },
+      {
+        "true_r": 0.286,
+        "n": 30,
+        "log_r_mse": 0.05867793411016464
+      },
+      {
+        "true_r": 0.37,
+        "n": 30,
+        "log_r_mse": 0.09353755414485931
+      },
+      {
+        "true_r": 0.5,
+        "n": 30,
+        "log_r_mse": 0.08710118383169174
+      },
+      {
+        "true_r": 0.667,
+        "n": 30,
+        "log_r_mse": 0.12763352692127228
+      },
+      {
+        "true_r": 1.0,
+        "n": 30,
+        "log_r_mse": 0.10575943440198898
+      },
+      {
+        "true_r": 1.333,
+        "n": 30,
+        "log_r_mse": 0.37642765045166016
+      },
+      {
+        "true_r": 2.0,
+        "n": 30,
+        "log_r_mse": 0.2878897488117218
+      },
+      {
+        "true_r": 2.5,
+        "n": 30,
+        "log_r_mse": 0.2639232575893402
+      },
+      {
+        "true_r": 3.333,
+        "n": 30,
+        "log_r_mse": 0.22770407795906067
+      },
+      {
+        "true_r": 5.0,
+        "n": 30,
+        "log_r_mse": 0.1703903079032898
+      },
+      {
+        "true_r": 7.4,
+        "n": 30,
+        "log_r_mse": 0.13304129242897034
+      },
+      {
+        "true_r": 10.0,
+        "n": 30,
+        "log_r_mse": 0.2950533330440521
+      },
+      {
+        "true_r": 13.333,
+        "n": 30,
+        "log_r_mse": 0.48759326338768005
+      },
+      {
+        "true_r": 20.0,
+        "n": 30,
+        "log_r_mse": 0.9594971537590027
+      }
+    ],
+    "interpretation": "Checkpoint-selection scores only; no independent test performance claim"
+  },
+  "target_inference": {
+    "true_r": 2.0,
+    "target_realisation_id": 3009,
+    "median": 1.4833565621643152,
+    "wis_calibrated_lo95": 0.7410760127039454,
+    "wis_calibrated_hi95": 2.9691241556822034,
+    "calibrated_log_r_sd": 0.3540674984069099,
+    "raw_lo95": 0.6562040865372853,
+    "raw_hi95": 3.353143839939974,
+    "target_truth_in_interval95": true,
+    "chosen_calibrator": "adaptive_8_tanh",
+    "n_fit_per_r": 240,
+    "n_selection_per_r": 30,
+    "n_calibration_per_r": 120,
+    "n_calibration": 2520,
+    "cv_mean_wis_log_r": 0.2045372043083482,
+    "cv_coverage95": 0.9607142857142857,
+    "raw_calibration_sample_wis": 0.2157232779805182,
+    "median_unchanged": true,
+    "encoder_and_blr_frozen": true,
+    "independent_test_results": false,
+    "interpretation": "CV scores select the calibration model and epoch; they are not independent test performance."
+  },
+  "verification": {
+    "status": "passed",
+    "n_fit": 5040,
+    "n_selection": 630,
+    "n_calibration": 2520,
+    "n_unique_seed_keys": 8190,
+    "all_simulations_generated_fresh": false,
+    "all_used_simulations_reused_unchanged": true,
+    "input_code_cache_encoder_head_and_calibrator_hashes_pass": true,
+    "encoder_cpu_mps_reload_verified": true,
+    "calibration_disjoint_from_fitting_and_selection": true,
+    "target_unchanged": true,
+    "original_checkpoint_unchanged": true,
+    "median_unchanged_by_calibration": true,
+    "torch_version": "2.2.2",
+    "numpy_version": "1.26.4",
+    "pyg_version": "2.7.0",
+    "independent_test_results": false,
+    "temperature_multiplier": 1.0
+  }
+}

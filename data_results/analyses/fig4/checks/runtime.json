@@ -1,0 +1,13 @@
+{
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:37:53) [Clang 19.1.7 ]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "torch": "2.10.0",
+    "torch-geometric": "2.8.0.post1",
+    "pandas": "2.3.3"
+  },
+  "device": "cpu",
+  "rng": "numpy.random.default_rng / PCG64"
+}

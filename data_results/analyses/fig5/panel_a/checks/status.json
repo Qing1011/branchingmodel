@@ -1,0 +1,65 @@
+{
+  "updated_utc": "2026-12-03T05:01:22Z",
+  "stage": "complete",
+  "completed": [
+    {
+      "run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5a_val30_grid21_20261202/runs/r0.025_id1",
+      "target_r": 0.025,
+      "target_id": 1,
+      "inference": {
+        "true_r": 0.025,
+        "target_realisation_id": 1,
+        "median": 0.03738320615089994,
+        "wis_calibrated_lo95": 0.02368389923477869,
+        "wis_calibrated_hi95": 0.05900650430350227,
+        "calibrated_log_r_sd": 0.23287474345729783,
+        "raw_lo95": 0.017746699817390278,
+        "raw_hi95": 0.07874726661862202,
+        "target_truth_in_interval95": true,
+        "chosen_calibrator": "adaptive_8_tanh",
+        "n_fit_per_r": 240,
+        "n_selection_per_r": 30,
+        "n_calibration_per_r": 120,
+        "n_calibration": 2520,
+        "cv_mean_wis_log_r": 0.1856470555048742,
+        "cv_coverage95": 0.9563492063492064,
+        "raw_calibration_sample_wis": 0.19806123741680098,
+        "median_unchanged": true,
+        "encoder_and_blr_frozen": true,
+        "independent_test_results": false,
+        "interpretation": "CV scores select the calibration model and epoch; they are not independent test performance."
+      }
+    },
+    {
+      "run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5a_val30_grid21_20261202/runs/r2.0_id3009",
+      "target_r": 2.0,
+      "target_id": 3009,
+      "inference": {
+        "true_r": 2.0,
+        "target_realisation_id": 3009,
+        "median": 1.4833565621643152,
+        "wis_calibrated_lo95": 0.7410760127039454,
+        "wis_calibrated_hi95": 2.9691241556822034,
+        "calibrated_log_r_sd": 0.3540674984069099,
+        "raw_lo95": 0.6562040865372853,
+        "raw_hi95": 3.353143839939974,
+        "target_truth_in_interval95": true,
+        "chosen_calibrator": "adaptive_8_tanh",
+        "n_fit_per_r": 240,
+        "n_selection_per_r": 30,
+        "n_calibration_per_r": 120,
+        "n_calibration": 2520,
+        "cv_mean_wis_log_r": 0.2045372043083482,
+        "cv_coverage95": 0.9607142857142857,
+        "raw_calibration_sample_wis": 0.2157232779805182,
+        "median_unchanged": true,
+        "encoder_and_blr_frozen": true,
+        "independent_test_results": false,
+        "interpretation": "CV scores select the calibration model and epoch; they are not independent test performance."
+      }
+    }
+  ],
+  "new_simulations": 0,
+  "current_figure": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_current.pdf",
+  "delivery_validation": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/final_validation.json"
+}

@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "b097f102231ed3213cf719c3315d4ae0c27e0836a873cc8b5accc1942630bbc6",
+  "feature_cache_sha256": "006f976bd4f2329a81957b5cac2c7661ad64d7572078730a255a6224a9df56e4",
+  "source_sha256": {
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/code/gnn_det.py": "2ed4e3032482af7629a275f60689bba055ea5c4aecfe0737a327aa078a9b53d5",
+    "communications medicine review_R2/fig5_wis/code/wis.py": "db4110fa631674845cb46612df2958ac8831670825db2e1082e01d56f638a195",
+    "communications medicine review_R2/fig5_wis/code/io_utils.py": "836bbcee6823c254df19d6578c6361284567fc939ed124398def33a73229a37d"
+  },
+  "inputs_sha256": {
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/data/W_avg.npy": "b32d1d31538e6acc721cdbfb0da2e878daba97843719f58fa487d4f47626fdf4",
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/data/pop_new.csv": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+  },
+  "device": "cpu",
+  "torch_version": "2.10.0",
+  "numpy_version": "2.2.6",
+  "batch_size": 64,
+  "n_features": 8,
+  "feature_window": [
+    10,
+    59
+  ],
+  "preprocessing": "float32 counts, then numpy.log1p",
+  "graph": "Original np.where(W>0), diagonal omitted, W[src,dst] float32",
+  "encoder_retrained": false,
+  "elapsed_seconds": 54.59381204199963
+}

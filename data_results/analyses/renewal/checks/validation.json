@@ -1,0 +1,368 @@
+{
+  "status": "passed",
+  "n_calibration": 2520,
+  "grid_r": [
+    0.025,
+    0.033,
+    0.05,
+    0.067,
+    0.1,
+    0.133,
+    0.2,
+    0.286,
+    0.37,
+    0.5,
+    0.667,
+    1.0,
+    1.333,
+    2.0,
+    2.5,
+    3.333,
+    5.0,
+    7.4,
+    10.0,
+    13.333,
+    20.0
+  ],
+  "realizations_per_r": 120,
+  "all_saved_arrays_checked": true,
+  "all_file_hashes_checked": true,
+  "source_inputs_unchanged": true,
+  "exact_historical_simulator_replays": 6,
+  "new_deterministic_replay_indices": [
+    0,
+    1259,
+    2519
+  ],
+  "historical_arrays_checked": 6700,
+  "no_identical_outbreaks_with_training_or_test": true,
+  "no_duplicate_fresh_arrays": true,
+  "disjoint_outbreak_seed_blocks": true,
+  "calibration_seed_range": [
+    2000000000,
+    2025199999
+  ],
+  "total_retry_attempts": 0,
+  "compressed_dataset_bytes": 26262508,
+  "by_r": [
+    {
+      "r": 0.025,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        372132.85,
+        2647217.0,
+        8455869.249999994
+      ],
+      "counties_touched_q05_q50_q95": [
+        77.0,
+        153.0,
+        223.25
+      ]
+    },
+    {
+      "r": 0.033,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        628113.65,
+        2786287.0,
+        8094215.049999999
+      ],
+      "counties_touched_q05_q50_q95": [
+        100.95,
+        164.0,
+        244.1
+      ]
+    },
+    {
+      "r": 0.05,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1054749.85,
+        2452202.0,
+        6343566.8
+      ],
+      "counties_touched_q05_q50_q95": [
+        134.85,
+        179.0,
+        229.0
+      ]
+    },
+    {
+      "r": 0.067,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1102194.2,
+        3006555.5,
+        6849614.05
+      ],
+      "counties_touched_q05_q50_q95": [
+        149.9,
+        195.0,
+        237.29999999999998
+      ]
+    },
+    {
+      "r": 0.1,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1591666.3,
+        3120331.5,
+        6154883.0
+      ],
+      "counties_touched_q05_q50_q95": [
+        169.85,
+        208.0,
+        247.1
+      ]
+    },
+    {
+      "r": 0.133,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1398824.35,
+        2769713.5,
+        4512275.399999999
+      ],
+      "counties_touched_q05_q50_q95": [
+        173.95,
+        205.0,
+        246.05
+      ]
+    },
+    {
+      "r": 0.2,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1673922.55,
+        3083854.0,
+        4656091.75
+      ],
+      "counties_touched_q05_q50_q95": [
+        187.9,
+        218.5,
+        249.1
+      ]
+    },
+    {
+      "r": 0.286,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1920817.0,
+        3037846.5,
+        4513300.899999999
+      ],
+      "counties_touched_q05_q50_q95": [
+        195.8,
+        222.5,
+        254.05
+      ]
+    },
+    {
+      "r": 0.37,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2019101.6,
+        2945515.0,
+        4339635.0
+      ],
+      "counties_touched_q05_q50_q95": [
+        198.95,
+        225.0,
+        264.29999999999995
+      ]
+    },
+    {
+      "r": 0.5,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        1951707.5,
+        2935864.5,
+        4268678.95
+      ],
+      "counties_touched_q05_q50_q95": [
+        206.95,
+        228.0,
+        262.15
+      ]
+    },
+    {
+      "r": 0.667,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2368376.55,
+        3138785.5,
+        4074223.9499999997
+      ],
+      "counties_touched_q05_q50_q95": [
+        212.95,
+        233.0,
+        262.05
+      ]
+    },
+    {
+      "r": 1.0,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2121708.55,
+        2997189.0,
+        3737107.05
+      ],
+      "counties_touched_q05_q50_q95": [
+        211.95,
+        233.5,
+        264.0
+      ]
+    },
+    {
+      "r": 1.333,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2412635.75,
+        3017970.5,
+        3572745.85
+      ],
+      "counties_touched_q05_q50_q95": [
+        216.95,
+        237.0,
+        272.05
+      ]
+    },
+    {
+      "r": 2.0,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2538186.8,
+        3013948.0,
+        3611666.1999999997
+      ],
+      "counties_touched_q05_q50_q95": [
+        220.0,
+        244.0,
+        275.15
+      ]
+    },
+    {
+      "r": 2.5,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2445733.8,
+        3007849.0,
+        3604061.05
+      ],
+      "counties_touched_q05_q50_q95": [
+        220.95,
+        239.5,
+        266.05
+      ]
+    },
+    {
+      "r": 3.333,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2492414.0,
+        2994109.0,
+        3566920.55
+      ],
+      "counties_touched_q05_q50_q95": [
+        221.0,
+        244.0,
+        278.0
+      ]
+    },
+    {
+      "r": 5.0,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2525567.1,
+        3050898.5,
+        3467278.75
+      ],
+      "counties_touched_q05_q50_q95": [
+        225.0,
+        245.0,
+        275.05
+      ]
+    },
+    {
+      "r": 7.4,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2619279.25,
+        3007102.0,
+        3596156.8
+      ],
+      "counties_touched_q05_q50_q95": [
+        223.95,
+        247.0,
+        281.1
+      ]
+    },
+    {
+      "r": 10.0,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2649950.3,
+        3031313.5,
+        3572971.0
+      ],
+      "counties_touched_q05_q50_q95": [
+        226.85,
+        246.0,
+        279.05
+      ]
+    },
+    {
+      "r": 13.333,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2616529.05,
+        3041256.5,
+        3501461.65
+      ],
+      "counties_touched_q05_q50_q95": [
+        227.95,
+        243.5,
+        272.1
+      ]
+    },
+    {
+      "r": 20.0,
+      "n": 120,
+      "retries": 0,
+      "total_infections_q05_q50_q95": [
+        2499155.6,
+        2972183.0,
+        3427437.6999999997
+      ],
+      "counties_touched_q05_q50_q95": [
+        223.8,
+        246.0,
+        270.0
+      ]
+    }
+  ],
+  "verification_seconds": 13.371724208001979,
+  "finished_utc": "2026-12-04T21:14:47.549391+00:00",
+  "WIS_fitted": false,
+  "predictor_changed": false
+}

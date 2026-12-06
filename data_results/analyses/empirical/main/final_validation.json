@@ -1,0 +1,34 @@
+{
+  "actual_manuscript_calibration_completed": true,
+  "artifacts_sha256": {
+    "RESULTS.md": "a5ad44f26f0f4cd30e21c9f09823de0ca5172a74bd61deb5d9d392e617e574d2",
+    "calibration_freeze.json": "7e573abe705d8ed97387be2a19aeea990b480d27a75f5aeb79c445272a5525c2",
+    "calibrator.json": "47272f324112bf362c438c694278a40d75d19cdfa3ec54ce35461e7269d10106",
+    "evaluation/empirical_wis_test_independent_test.json": "7125ab8657f5f823134ab90f369396ccf003e0b60c506c81fbc6d6869756516f",
+    "head/frozen_head.json": "2edb511c7447a0cb521971e23dd4bca936a00cee0b71651d85badcf3a0e348d7",
+    "independent_test_coverage.pdf": "80f71c95f020ae6a29648ca07a959813fae3fdea6be4b7c668604ad4f3131aa4",
+    "independent_test_coverage.png": "0804b4a504e8a19aaa5083bc79dba07f2901e18a83ddaccaf91c22f2dfd70320",
+    "manuscript_predictor_check.json": "8607bb19c75559e7c6ca60cc061b19af48eb7ccf5de6e8e0707f54ed1f2c5920",
+    "real/empirical_wis_real.json": "88db5a3e5eee8e1f01f54954cf4a347232868e1492ba9c212407575fb0be7e68",
+    "summary.json": "568261d49b0d18c5e416d7811df911643520642860aba99d894b0500a43ab2f2"
+  },
+  "calibration_test_and_training_latent_ids_disjoint": true,
+  "calibrator_unchanged_since_freeze": true,
+  "covariances_positive_semidefinite": true,
+  "implementation_checks": {
+    "command": "python -m unittest discover -s realworld_wis/code -p test_joint_wis.py",
+    "historical_replay_outbreaks": 3,
+    "includes_bfloat16_cli_change": true,
+    "seconds": 14.391,
+    "unit_tests_passed": 11
+  },
+  "means_unchanged": true,
+  "n_calibration": 2000,
+  "n_test": 2000,
+  "observation_streams_distinct": true,
+  "original_cluster_job": 12570262,
+  "predictor_unchanged_since_freeze": true,
+  "real_medians_identical_to_pre_wis_reference": true,
+  "simulation_seeds_disjoint": true,
+  "simulator_replay": true
+}

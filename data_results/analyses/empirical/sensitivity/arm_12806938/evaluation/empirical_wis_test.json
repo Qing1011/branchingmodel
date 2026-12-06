@@ -1,0 +1,315 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7408304709278496,
+        -0.31246057470892713
+      ],
+      [
+        -0.31246057470892713,
+        1.8732916745454298
+      ]
+    ],
+    "T_cal": [
+      0.9722238114557158,
+      0.9722238114557158
+    ],
+    "a": [
+      0.01637351957903427,
+      -0.0011480841234581683
+    ],
+    "alpha": 5.990639196515814,
+    "b": [
+      1.0051944083722717,
+      1.0025234613435825
+    ],
+    "epi_median": 0.0012822010665651334,
+    "rho": -0.26523638936574045
+  },
+  "coverage": {
+    "r_post": [
+      {
+        "bias_logr": -0.16898799293875605,
+        "coverage": 0.995,
+        "n": 200,
+        "pred_median_r": 0.021674084568735572,
+        "r": 0.025,
+        "width_fold": 18.12492713642383
+      },
+      {
+        "bias_logr": 0.7632060934457234,
+        "coverage": 0.975,
+        "n": 200,
+        "pred_median_r": 0.09768724600971215,
+        "r": 0.05,
+        "width_fold": 33.2591735441924
+      },
+      {
+        "bias_logr": 1.2523909397386808,
+        "coverage": 0.995,
+        "n": 200,
+        "pred_median_r": 0.33165894444018934,
+        "r": 0.1,
+        "width_fold": 621.9340594820242
+      },
+      {
+        "bias_logr": 1.2663633869893784,
+        "coverage": 1.0,
+        "n": 200,
+        "pred_median_r": 1.0359492457979418,
+        "r": 0.25,
+        "width_fold": 618.4882930560926
+      },
+      {
+        "bias_logr": 0.8077718122913174,
+        "coverage": 1.0,
+        "n": 200,
+        "pred_median_r": 1.2153429852185778,
+        "r": 0.5,
+        "width_fold": 568.9721106339687
+      },
+      {
+        "bias_logr": 0.286982040298824,
+        "coverage": 1.0,
+        "n": 200,
+        "pred_median_r": 1.5305981215784643,
+        "r": 1.0,
+        "width_fold": 513.5846216544559
+      },
+      {
+        "bias_logr": -0.3156507889548289,
+        "coverage": 1.0,
+        "n": 200,
+        "pred_median_r": 1.60882448074482,
+        "r": 2.0,
+        "width_fold": 515.6840387906914
+      },
+      {
+        "bias_logr": -1.1975065859241847,
+        "coverage": 1.0,
+        "n": 200,
+        "pred_median_r": 1.6536038580263648,
+        "r": 5.0,
+        "width_fold": 516.551653317234
+      },
+      {
+        "bias_logr": -1.800017264600521,
+        "coverage": 0.995,
+        "n": 200,
+        "pred_median_r": 1.7312240049206922,
+        "r": 10.0,
+        "width_fold": 488.2160047774962
+      },
+      {
+        "bias_logr": -2.52048445206063,
+        "coverage": 0.92,
+        "n": 200,
+        "pred_median_r": 1.8403760667364237,
+        "r": 20.0,
+        "width_fold": 442.5899289592736
+      }
+    ],
+    "r_pre": [
+      {
+        "bias_logr": 0.1325513491661539,
+        "coverage": 0.935,
+        "n": 200,
+        "pred_median_r": 0.027673434723810654,
+        "r": 0.025,
+        "width_fold": 3.099466812303265
+      },
+      {
+        "bias_logr": 0.09253269816647249,
+        "coverage": 0.955,
+        "n": 200,
+        "pred_median_r": 0.054369601320135526,
+        "r": 0.05,
+        "width_fold": 3.7858312682985114
+      },
+      {
+        "bias_logr": 0.1876641454292997,
+        "coverage": 0.965,
+        "n": 200,
+        "pred_median_r": 0.1130707727864691,
+        "r": 0.1,
+        "width_fold": 5.105578545779287
+      },
+      {
+        "bias_logr": 0.4159293253959019,
+        "coverage": 0.99,
+        "n": 200,
+        "pred_median_r": 0.35431791186652994,
+        "r": 0.25,
+        "width_fold": 15.414026487957162
+      },
+      {
+        "bias_logr": 0.7084926345561081,
+        "coverage": 0.98,
+        "n": 200,
+        "pred_median_r": 1.0493456008470043,
+        "r": 0.5,
+        "width_fold": 87.36090868387097
+      },
+      {
+        "bias_logr": 0.5621341088997174,
+        "coverage": 0.99,
+        "n": 200,
+        "pred_median_r": 1.8267710806558268,
+        "r": 1.0,
+        "width_fold": 109.64441851377958
+      },
+      {
+        "bias_logr": 0.2321679326930594,
+        "coverage": 1.0,
+        "n": 200,
+        "pred_median_r": 2.487130692803648,
+        "r": 2.0,
+        "width_fold": 108.7941750902855
+      },
+      {
+        "bias_logr": -0.39860325309457395,
+        "coverage": 0.99,
+        "n": 200,
+        "pred_median_r": 3.584776044667822,
+        "r": 5.0,
+        "width_fold": 95.81964293617405
+      },
+      {
+        "bias_logr": -1.098236430086985,
+        "coverage": 0.955,
+        "n": 200,
+        "pred_median_r": 3.4108679918588147,
+        "r": 10.0,
+        "width_fold": 94.85926729836086
+      },
+      {
+        "bias_logr": -1.7523357986884311,
+        "coverage": 0.81,
+        "n": 200,
+        "pred_median_r": 3.821425212264077,
+        "r": 20.0,
+        "width_fold": 82.77625433029567
+      }
+    ]
+  },
+  "coverage_overall": {
+    "r_post": 0.988,
+    "r_pre": 0.957
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.5211064713877052,
+      "r_pre": 0.8016395584205841
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "ratio": {
+    "by_decile": [
+      {
+        "coverage": 0.91,
+        "hi_ratio": 0.01908173988910069,
+        "lo_ratio": 0.0012499999129189576,
+        "n": 200
+      },
+      {
+        "coverage": 0.97,
+        "hi_ratio": 0.049999998305995476,
+        "lo_ratio": 0.01908173988910069,
+        "n": 100
+      },
+      {
+        "coverage": 0.9846153846153847,
+        "hi_ratio": 0.19999999398584362,
+        "lo_ratio": 0.049999998305995476,
+        "n": 260
+      },
+      {
+        "coverage": 1.0,
+        "hi_ratio": 0.49999999904767284,
+        "lo_ratio": 0.19999999398584362,
+        "n": 200
+      },
+      {
+        "coverage": 0.9785714285714285,
+        "hi_ratio": 1.0,
+        "lo_ratio": 0.49999999904767284,
+        "n": 140
+      },
+      {
+        "coverage": 0.995,
+        "hi_ratio": 2.0000000038093084,
+        "lo_ratio": 1.0,
+        "n": 200
+      },
+      {
+        "coverage": 0.9884615384615385,
+        "hi_ratio": 5.000000150353914,
+        "lo_ratio": 2.0000000038093084,
+        "n": 260
+      },
+      {
+        "coverage": 0.9772727272727273,
+        "hi_ratio": 20.000000677601832,
+        "lo_ratio": 5.000000150353914,
+        "n": 220
+      },
+      {
+        "coverage": 0.9727272727272728,
+        "hi_ratio": 52.406122597408284,
+        "lo_ratio": 20.000000677601832,
+        "n": 220
+      },
+      {
+        "coverage": 0.925,
+        "hi_ratio": 800.000055731871,
+        "lo_ratio": 52.406122597408284,
+        "n": 200
+      }
+    ],
+    "coverage": 0.971,
+    "median_width_fold": 2450.655011483042
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/checkpoints/det_tv_jhu56_seedc_x2271_m10_tau0_a006_0125_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibrator_sha256": "d773777c59c5ec235edaf4be7c42fe38160a135272676f86e698c7d4bf4ab000",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12806938/head/frozen_head.json",
+    "levels": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "limitations": "Three projection scores do not establish full joint calibration; WIS minimization does not guarantee nominal coverage.",
+    "method": "joint_wis",
+    "predictor_id": "642540be79f47e645d9c5f79dd0fd94e1e0080d6a99581e4b7b5dfb5627df309"
+  },
+  "wis_independent_test_report": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12806938/evaluation/empirical_wis_test_independent_test.json"
+}

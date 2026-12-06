@@ -1,0 +1,6 @@
+{
+  "common11_wis_matches_shared_definition": true,
+  "historical_metric_cells_reproduced": 273,
+  "coverage_counts_and_wilson_intervals_valid": true,
+  "n_curves_checked": 4004
+}

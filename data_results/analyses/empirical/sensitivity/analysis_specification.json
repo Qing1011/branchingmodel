@@ -1,0 +1,61 @@
+{
+  "analysis": "Fresh Bayesian-head refit on recovered frozen SI encoders",
+  "calibration": 2000,
+  "calibration_test_design": "10 x 10 joint grid; 20 outbreaks per cell per set",
+  "checkpoint_sha256": {
+    "12626480": "52d509c9c73f26906ae743f6c8d5483039c160e12ca71c7d660ac68a269fbc54",
+    "12626485": "3601ef6a49b17bbdfc8736fd43d59ff082edc02591c91e689008fbf1fa475ece",
+    "12806937": "f88d5e5f0d1699471e1f2e7376de781dc6ba6032ca0ac0914c558668f5427a8d",
+    "12806938": "9ef77d984a3d12e628f601498b7c88832d528f3cdc7277ddff6a359572e2ff5b",
+    "12818786": "513c3fe6d25c0058c7e6a394c87a386142b9ac527ce289f9a5a0af10bc459c7a"
+  },
+  "encoder_training_performed": false,
+  "fresh_head_fitting_distribution": "continuous independent log-uniform priors",
+  "groups": {
+    "x2271": {
+      "calibration_seed": 500000000,
+      "label_seed": 800000000,
+      "scale": 0.2271,
+      "seeds": 4158,
+      "test_seed": 600000000,
+      "training_seed": 700000000
+    },
+    "x2384": {
+      "calibration_seed": 510000000,
+      "label_seed": 810000000,
+      "scale": 0.2384,
+      "seeds": 4365,
+      "test_seed": 610000000,
+      "training_seed": 710000000
+    },
+    "x2458": {
+      "calibration_seed": 520000000,
+      "label_seed": 820000000,
+      "scale": 0.2458,
+      "seeds": 4501,
+      "test_seed": 620000000,
+      "training_seed": 720000000
+    }
+  },
+  "head_fit_split": "5040 BLR fit / 1260 affine and temperature reference",
+  "head_fitting": 6300,
+  "historical_results_comparison_only": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/results",
+  "independent_test": 2000,
+  "main_run_preserved": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/manuscript_20261201",
+  "means_fixed_during_wis": true,
+  "model_selection": "Five-fold grouped CV on calibration data only; no test-based selection",
+  "original_predictor_reproduction_claimed": false,
+  "original_wide_prior_fitting_data_available": false,
+  "parameter_prior": {
+    "independent": true,
+    "r_post": [
+      0.025,
+      20.0
+    ],
+    "r_pre": [
+      0.025,
+      20.0
+    ]
+  },
+  "provenance_limit": "Sensitivity DGP settings are recovered from matching seeding configurations of older narrow-prior ensembles and checked by historical replay. The missing wide-prior sensitivity ensembles cannot be replay-verified directly."
+}

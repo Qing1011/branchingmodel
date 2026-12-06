@@ -1,0 +1,51 @@
+{
+  "source": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/outputs/wis_perturbation_repeat/results_all.csv",
+    "sha256": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221"
+  },
+  "source_sha256_verified": true,
+  "method": "wis_adaptive",
+  "unique_outbreaks": 18200,
+  "conditions": 91,
+  "outbreaks_per_condition": 200,
+  "displayed_individual_intervals": 22400,
+  "rows_true_r": [
+    0.025,
+    0.06,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "columns_misspecification": [
+    "size",
+    "split",
+    "migrate",
+    "migstruct"
+  ],
+  "sigma_values": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "representation": "One-colour continuous fills across sigma, matching interval-centre ranks between independent simulations",
+  "y_axis": "Original r values on a logarithmic axis, shared within each row",
+  "opacity_per_interval": 0.012,
+  "horizontal_halfwidth": null,
+  "baseline": "Same unperturbed 200 intervals repeated across four columns per r",
+  "endpoints_verified_against_existing_export": true,
+  "no_clipped_intervals": true,
+  "aggregate_interval_or_width_plotted": false,
+  "calibration_refitted": false,
+  "overall_title": false,
+  "reference_line": "Ground-truth r",
+  "interpolation": "Display only between sampled sigma levels; 200 interval-centre ranks matched independently at each sigma; no paired outbreak trajectories implied",
+  "colour": "#286bb0",
+  "provenance_limit": "Same archived WIS predictions as the preceding figures; not regenerated with the latest Fig. 5 pairings.",
+  "artifacts": {
+    "figS5_WIS_intervals_continuous.png": "d86daf68e09ea81ea3faef2656583aed32cf9b441ddb4d4eb3d0494c5cb4ea97",
+    "figS5_WIS_intervals_continuous.pdf": "bd421d100d6e3bf959a22be3b67a9ef255b43c50075ae2d5b80d224287f51391"
+  }
+}

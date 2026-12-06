@@ -1,0 +1,45 @@
+{
+  "baseline_commit": "10fc925f63f072f317d8c158ba531ed48cc63e60",
+  "inputs": {
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/W_avg.csv": {
+      "bytes": 246804100,
+      "sha256": "3cb0a3ed0398a7049247673884954bc502cefb9c53454b0fe98771d0abb0d27a"
+    },
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv": {
+      "bytes": 78550,
+      "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+    },
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig4_calibration_200/data/mobility.npy": {
+      "bytes": 78977440,
+      "sha256": "b3e93b7c41e520a420d50a6e1193847b07287f8f85b42629b86f2dd0ab58bd10"
+    },
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig4_calibration_200/data/population.npy": {
+      "bytes": 25264,
+      "sha256": "916359d068b5991a4d050979cc5aa514727c12890ee80c7cfcdf9c8d319ca00b"
+    },
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/src/branching_model/branching_v_tx.py": {
+      "bytes": 5354,
+      "sha256": "c5ff55a721b1666b38c8c2163f4d1358eaeab02023fdaea3fd01b22b381e90e5"
+    }
+  },
+  "code_sha256": {
+    "calibrate.py": "89ea7574896a2f87b2174edf7fdf70b3f2795c817a6b6dfcb48c12c841f079c5",
+    "generate.py": "47214af825ab6751870fc62c838435752ed244889eaf4e65794e4415abbd7f05",
+    "io_utils.py": "836bbcee6823c254df19d6578c6361284567fc939ed124398def33a73229a37d",
+    "plot.py": "9ab577c2693635a453f9efe00e22cf0300d64fb918c52445732f50d802bc00c3",
+    "prepare.py": "41389e2ca36310a45841e864a5c8451e9e09aed956b6ab1df7e113057e1df4b4",
+    "score.py": "35184c0556714fec06580b77a5f7efd546b02c22f724e15bbac6801a467602b1",
+    "simulator.py": "7e34b4ac678c41078ca978d070b67cf45d3499cc19d8320e4980000e52155310",
+    "validate_simulator.py": "a9ad011b1b4b964a94bc49998c99ade07f84a0a3dcbb798955592f5d0622f9f2",
+    "verify_results.py": "2cfd8e899926c35941b84a5eaf4a61d5d402ff2ed2835d572ee08fae78cef3a3"
+  },
+  "data_split": {
+    "training_existing": 180,
+    "calibration_existing": 120,
+    "test_new": 200,
+    "per": "each of 63 (r,R0) conditions"
+  },
+  "WIS_target": "log-r",
+  "encoder_retrained": false,
+  "baseline_repository_modified": false
+}

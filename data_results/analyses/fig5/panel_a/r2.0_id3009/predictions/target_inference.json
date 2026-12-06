@@ -1,0 +1,21 @@
+{
+  "true_r": 2.0,
+  "target_realisation_id": 3009,
+  "median": 1.4833565621643152,
+  "log_median": 0.3943074672734796,
+  "raw_lo95": 0.6562040865372853,
+  "raw_hi95": 3.353143839939974,
+  "raw_log_r_sd": 0.4161254515911346,
+  "epistemic_variance": 0.00016041233859131427,
+  "evidence_alpha": 5.396406745447433,
+  "evidence_beta": 5.78034751834903,
+  "evidence_iterations": 6,
+  "cpu_target_median": 1.483299621687999,
+  "cpu_mps_relative_difference": 3.8386236841936316e-05,
+  "fitting_outbreaks": 5040,
+  "checkpoint_selection_outbreaks": 630,
+  "affine_mean_correction": false,
+  "calibrated": false,
+  "encoder_frozen": true,
+  "checkpoint_sha256": "027bf8e02cb4f5183e94085f75f7c218ded7816696f7d6ffe459ef279c8d7b81"
+}

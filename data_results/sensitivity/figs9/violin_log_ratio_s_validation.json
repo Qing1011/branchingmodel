@@ -1,0 +1,70 @@
+{
+  "source": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/outputs/wis_perturbation_repeat/results_all.csv",
+    "sha256": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221"
+  },
+  "source_sha256_verified": true,
+  "individual_width_export": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/figS5_calibration_20261201/interval_widths_WIS_all_outbreaks.csv",
+    "sha256": "de143f11645a4593fb4bde3b748bbbe4e89627d69b24283b92349756814167f9"
+  },
+  "method": "wis_adaptive",
+  "unique_outbreaks": 18200,
+  "unique_conditions": 91,
+  "row_true_r": [
+    0.025,
+    0.06,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "column_misspecification": [
+    "size",
+    "split",
+    "migrate",
+    "migstruct"
+  ],
+  "perturbation_strength_symbol": "s",
+  "perturbation_strength_values": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "x_positions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "equal_categorical_spacing": true,
+  "violin_count": 112,
+  "observations_per_violin": 200,
+  "displayed_widths": 22400,
+  "statistic": "Individual natural log(U95/L95)",
+  "y_axis": "Linear, zero-based, shared within each row; retains every observed width",
+  "kde": "Gaussian, Scott bandwidth, evaluated at 400 points between each observed minimum and maximum; no tail trimming",
+  "violin_colours": [
+    "#7b8188",
+    "#65a7cd",
+    "#286bb0",
+    "#c44e22"
+  ],
+  "violin_alpha": 0.35,
+  "point_alpha": 0.12,
+  "median_bars": true,
+  "means": false,
+  "confidence_bands": false,
+  "baseline": "Same baseline widths repeated in four columns; exported once",
+  "calibration_refitted": false,
+  "overall_title": false,
+  "explanatory_footer": false,
+  "all_widths_positive_and_visible": true,
+  "provenance_limit": "Same archived WIS predictions as previous figures; not regenerated with latest Fig. 5 pairings.",
+  "artifacts": {
+    "figS5_WIS_log_ratio_violin_s.png": "f13f7ed97cb620b0df6acb1b97e5a209cb6f5c18935f4a49f23695830317eb2f",
+    "figS5_WIS_log_ratio_violin_s.pdf": "8964ab2fe1c03992dc4793e2eecd275f4915606546d6069186f024f05083f733"
+  }
+}

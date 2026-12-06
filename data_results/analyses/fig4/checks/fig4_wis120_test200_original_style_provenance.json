@@ -1,0 +1,85 @@
+{
+  "renderer": "Original draw_panel, panel and compose functions imported without modification",
+  "method": "wis120",
+  "calibration_outbreaks_per_condition": 120,
+  "test_outbreaks_per_condition": 200,
+  "total_test_outbreaks": 12600,
+  "axes_limits": [
+    0.012,
+    70
+  ],
+  "interval_note": "95% WIS-calibrated predictive intervals; clipped visually at original axes limits only",
+  "point_estimates_unchanged": true,
+  "input_sha256": {
+    "communications medicine review/fig4_rebuild/fig4_plot_original_style.py": "13dc769bd19144f934a71d2e4eaabd019d0407046ae37e28e952af89656a3b07",
+    "communications medicine review_R2/fig4_calibration_200/results/test_predictions.csv": "bf36709286b7e47ff9d0d3927f2dedd05b24403517645387dfaf4b7d2c398221",
+    "communications medicine review_R2/fig4_calibration_200/results/test_summary.csv": "29f02d79e059bac62ed7bd6e0e59f6063e2bb5997ae012c72ef55c98101257bc",
+    "communications medicine review_R2/fig4_calibration_200/results/calibration_freeze.json": "b7691a23d891fd5a679d0a5d7ac8e350f82f6cd6eec1f4cf26fb259aafa88310",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-1.5.json": "3b1b83cd058aa0b97cb0505034fe2a2b21a61b9d3948d434a7da0890357ef66d",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-1.5.pt": "59f300437df980d6154992b961880e2b667b25cc969d8317453ba4ec43f17f6a",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-2.5.json": "3c85600c503049de947e2ad96336d53437b10d6375e986429c7c9aabbb2a9258",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-2.5.pt": "07445884b05c5d04fa38f16e2d4cc59b1246eb1f45b9aa870ee9109729ff2832",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-5.5.json": "7f9e914dd36bb7254d6b1808047dbc84fd4f8ff4ab9e6a01449e05635afb15cb",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-5.5.pt": "f020b6029499d23918f66135492de651b2a0af91c9bc4a1b80af6c4d50528049"
+  },
+  "checks": [
+    {
+      "R0": 1.5,
+      "n": 4200,
+      "n_per_r": 200,
+      "coverage95": 0.9595238095238096,
+      "intervals_below_plot_limit": 61,
+      "intervals_above_plot_limit": 10
+    },
+    {
+      "R0": 2.5,
+      "n": 4200,
+      "n_per_r": 200,
+      "coverage95": 0.9597619047619048,
+      "intervals_below_plot_limit": 31,
+      "intervals_above_plot_limit": 14
+    },
+    {
+      "R0": 5.5,
+      "n": 4200,
+      "n_per_r": 200,
+      "coverage95": 0.9702380952380952,
+      "intervals_below_plot_limit": 4,
+      "intervals_above_plot_limit": 0
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/fig4_wis120_test200_original_style.png",
+      "sha256": "59d853e73b558ac7d237e0b53a845e686a5b085552e104d2cf46954aa0da611a"
+    },
+    {
+      "path": "results/fig4_wis120_test200_original_style.pdf",
+      "sha256": "52554a2ec4e3240202ef776d01017dd245c79e5d450c9b57a2e48a4f88a679d6"
+    },
+    {
+      "path": "results/fig4_wis120_test200_R0-1.5_panel.png",
+      "sha256": "670793f003bd1caace2cf67fa92cf71e23e5bfb1b3af538debc68fd83d8148b3"
+    },
+    {
+      "path": "results/fig4_wis120_test200_R0-1.5_panel.pdf",
+      "sha256": "67ade15c03f5dbe9e56724c177509e4262c808ae4b3a537125de8998e8893feb"
+    },
+    {
+      "path": "results/fig4_wis120_test200_R0-2.5_panel.png",
+      "sha256": "1f5a1e4a84fcf24ef39f7653bf4a7382b6b32c3c40e6f37ceee01103ce83ab7f"
+    },
+    {
+      "path": "results/fig4_wis120_test200_R0-2.5_panel.pdf",
+      "sha256": "06f11c17e4b422c66d96a43f3ee39c55b9d7765639efa7ca6e86732417adf364"
+    },
+    {
+      "path": "results/fig4_wis120_test200_R0-5.5_panel.png",
+      "sha256": "b6b42ee3d69e2c9483b6b7666155a02958eead0c651a7d15f21196c5d300e395"
+    },
+    {
+      "path": "results/fig4_wis120_test200_R0-5.5_panel.pdf",
+      "sha256": "29eca2d55d8ee22be82274260ac95e7eeaf65a51af09622f890a5c3136cb4807"
+    }
+  ]
+}

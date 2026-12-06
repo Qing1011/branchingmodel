@@ -1,0 +1,64 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7108087716306658,
+        -0.3066114507585058
+      ],
+      [
+        -0.3066114507585058,
+        1.810112104181583
+      ]
+    ],
+    "T_cal": [
+      1.0228677096246437,
+      1.0228677096246437
+    ],
+    "a": [
+      0.014909296294455613,
+      -0.004857944991698772
+    ],
+    "alpha": 5.649752140845957,
+    "b": [
+      0.9932645236895724,
+      0.9868261548475007
+    ],
+    "epi_median": 0.0013006234998328356,
+    "rho": -0.27030821493581936
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.5290287515750709,
+      "r_pre": 0.807356132531591
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/checkpoints/det_tv_jhu56_seedc_x2271_m10_tau0_a008_013_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibration_bundle": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12806937/head/calibration.npz",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12806937/head/frozen_head.json",
+    "method": "temperature_export",
+    "predictor_id": "b34d9d82f8e23f46cd0ed980c902581549b64a6edc260486c282fb0a913257d4"
+  }
+}

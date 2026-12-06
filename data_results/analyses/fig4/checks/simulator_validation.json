@@ -1,0 +1,57 @@
+{
+  "delay_cdf_max_error_1million": 0.0006882982823794848,
+  "offspring_moment_checks": [
+    {
+      "r": 0.025,
+      "R0": 5.5,
+      "susceptibility": 0.73,
+      "mean_z": 0.3798089877865931,
+      "variance_ratio": 0.9479844094219932,
+      "explicit_tail_probability": 9.96153970987533e-13
+    },
+    {
+      "r": 0.5,
+      "R0": 2.5,
+      "susceptibility": 0.29,
+      "mean_z": -1.028051992637675,
+      "variance_ratio": 1.0183455257237402,
+      "explicit_tail_probability": 9.425114377013401e-13
+    },
+    {
+      "r": 20.0,
+      "R0": 1.5,
+      "susceptibility": 0.97,
+      "mean_z": 0.6273044959243539,
+      "variance_ratio": 1.0178555532622888,
+      "explicit_tail_probability": 1.3962485400680928e-13
+    }
+  ],
+  "reference_comparison_replicates_per_sampler": 1500,
+  "reference_distribution_checks": [
+    {
+      "day": 5,
+      "reference_mean": 15.449333333333334,
+      "aggregate_mean": 15.172666666666666,
+      "mean_difference_z": 1.3559638949629913,
+      "ks_pvalue": 0.265630671107361
+    },
+    {
+      "day": 10,
+      "reference_mean": 32.925333333333334,
+      "aggregate_mean": 31.673333333333332,
+      "mean_difference_z": 1.880464561971701,
+      "ks_pvalue": 0.15414686242782993
+    },
+    {
+      "day": 15,
+      "reference_mean": 59.958666666666666,
+      "aggregate_mean": 57.352666666666664,
+      "mean_difference_z": 1.7804213881513082,
+      "ks_pvalue": 0.04702018270311612
+    }
+  ],
+  "deterministic_rerun": true,
+  "elapsed_seconds": 7.463480710983276,
+  "equivalence_basis": "Exact Erlang-mixture delay and multinomial aggregation of independent offspring routes; unbounded NB tail retained",
+  "all_passed": true
+}

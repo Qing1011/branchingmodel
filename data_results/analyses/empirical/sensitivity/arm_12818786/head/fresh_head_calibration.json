@@ -1,0 +1,64 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7509737529766269,
+        -0.34303951295442464
+      ],
+      [
+        -0.34303951295442464,
+        1.8126824591454231
+      ]
+    ],
+    "T_cal": [
+      0.9828477293137007,
+      0.9828477293137007
+    ],
+    "a": [
+      0.043228639001755026,
+      -0.01569186495464121
+    ],
+    "alpha": 3.9340243719718173,
+    "b": [
+      1.0145274231931993,
+      1.001617033694242
+    ],
+    "epi_median": 0.0013009377140630182,
+    "rho": -0.2940159572957524
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.5046713168867404,
+      "r_pre": 0.805456382087761
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/checkpoints/det_tv_jhu56_seedc_x2384_m10_tau0_a006_0125_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibration_bundle": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12818786/head/calibration.npz",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12818786/head/frozen_head.json",
+    "method": "temperature_export",
+    "predictor_id": "b8ab42d2a6c162f84f3dbb189b0dd9f7b50246cb054273c81a445a8d7845a912"
+  }
+}

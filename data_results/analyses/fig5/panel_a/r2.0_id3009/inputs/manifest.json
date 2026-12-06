@@ -1,0 +1,21 @@
+{
+  "files": {
+    "config.json": "cb48897c509012bc6de2e09639ab24aa860069685b5ba69ec0c8b1ebe4eae7dc",
+    "data/cache_manifest.json": "885b902e8de3e9e1edab7c94e5ac29a66004c6d05c992462c5a62c2123f079fd",
+    "inputs/shared.npz": "3fc0ddc265b34f4b3d30da33bcca299e682e353b2de7d2d28eef78bee6adfe0e",
+    "inputs/epiestim_Rt.npz": "3cc655760ed3ca1fd1e0798c70dde449c5d9e9a9bf38228ebfdeff66f1cebdb1",
+    "inputs/target_NewInf_r-2.0_3009.npy.gz": "4974cce68c1c8f92f90785b255409b7a6746a065a78ac70d04a1273a53e0dabc",
+    "code/gnn_det.py": "3aee4411545a857a6316c964651891da4b4588829c38060ad1969c97e6178e7d",
+    "code/wis_scale.py": "b712b511c676d23fafda2ce9a9b1fabf9a179ab7abce99c74962b6a433ad6e6d",
+    "code/epiestim_national.py": "bb32b954661ecb80a38a5a370ff36ee63fa35d1fa54768cf3142a8965c5d32cc",
+    "code/run_pipeline.py": "e6410cecf24c2f447f429cc256dab9447e3109a64a219ca5d113ff7010df074a",
+    "code/fast_sim.py": "a8bd0c46d764181e19ce12b800bd43c057c25e27a088d85d476790fdb07c18df",
+    "code/source_snapshots.json": "bfc9f1cc0cc3588639244423a640e53e5dc1daf6b059846a396c6307a54b1256"
+  },
+  "target_source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-2.0/NewInf_r-2.0_3009.npy.gz",
+  "target_source_sha256": "4974cce68c1c8f92f90785b255409b7a6746a065a78ac70d04a1273a53e0dabc",
+  "reused_source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r2.0_id3009_rmin0.01_pat30_20261130",
+  "new_simulations": 0,
+  "all_used_seed_keys_unique": true,
+  "target_excluded_from_encoder_fitting_and_selection": true
+}

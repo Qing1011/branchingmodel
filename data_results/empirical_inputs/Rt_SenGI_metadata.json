@@ -1,0 +1,19 @@
+{
+  "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/real_simulation/real_inf.npy",
+  "source_start": "2020-02-21",
+  "output_start": "2020-02-23",
+  "percentile_field": "50prctile (real_inf.npy, confirmed project source)",
+  "seir_latent_mean_days_z": 3.638,
+  "seir_infectious_mean_days_d": 3.506,
+  "seir_gi_continuous_mean_days": 7.144,
+  "seir_gi_continuous_sd_days": 5.052433077241103,
+  "max_lag_days": 60,
+  "pmf_tail_mass_before_normalisation": 9.135994921694035e-07,
+  "pmf_discrete_mean_days": 7.644009000457549,
+  "cori_window_days": 7,
+  "gamma_prior_shape": 1.0,
+  "gamma_prior_scale": 5.0,
+  "historical_anchor_drop_days": 2,
+  "rt_definition": "Cori/EpiEstim instantaneous Rt, inferred from national Sen 50th-percentile infection incidence with a non-parametric Sen-SEIR generation-interval PMF",
+  "important_limit": "A national renewal Rt is a summary of the Sen county-level SEIR/metapopulation process; it is not the source model's mechanistic beta(t)."
+}

@@ -1,0 +1,27 @@
+{
+  "archived_medians": {
+    "r_post": 1.912486411371984,
+    "r_pre": 0.05292857535657323,
+    "ratio": 36.13334382208101
+  },
+  "calibration_test_fitting_ids_disjoint": true,
+  "calibrator_sha256": "d773777c59c5ec235edaf4be7c42fe38160a135272676f86e698c7d4bf4ab000",
+  "completed": true,
+  "fresh_head_medians": {
+    "r_post": 2.044915385865347,
+    "r_pre": 0.04883614929717686,
+    "ratio": 41.87298579627285
+  },
+  "fresh_head_refit": true,
+  "head_sha256": "4836335b6249532c3e33873dd358f812569b2e6b1ac87b4ab91453863edabae4",
+  "independent_test": true,
+  "means_unchanged_by_wis": true,
+  "median_changes_due_to_head_refitting": {
+    "r_post": 0.06924440022471101,
+    "r_pre": -0.0773197848577295,
+    "ratio": 0.15884613398786418
+  },
+  "original_encoder_sha256": "9ef77d984a3d12e628f601498b7c88832d528f3cdc7277ddff6a359572e2ff5b",
+  "predictor_id": "642540be79f47e645d9c5f79dd0fd94e1e0080d6a99581e4b7b5dfb5627df309",
+  "test_report_sha256": "2f7cbd811c10fc59b965a4a72ef182a466e364d895baf7a618300df4a3a7b637"
+}

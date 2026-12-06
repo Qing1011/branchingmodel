@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "n_points": 14,
+  "grid_values": 21,
+  "training_per_grid_r": 240,
+  "checkpoint_validation_per_grid_r": 30,
+  "calibration_per_grid_r": 120,
+  "new_simulations": 0,
+  "r001_excluded": true,
+  "original_figure_size_preserved": true,
+  "source_freezes_verified": true,
+  "panel_b_unchanged": true,
+  "independent_test_results": false,
+  "current_calibration_diagnostics": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5a_val30_grid21_20261202/results/calibration",
+  "artifacts": {
+    "README.md": "1c6f0fe27c7b69dbf30397797e53921be34d1fc8b5bf191a96537ea59d80bff2",
+    "code/build_fig5.py": "64fdf7cae91ed341dee0719468490c46e4fcacb26bd8b25e234c0edba5c71b15",
+    "results/fig5_wis_original_encoders_data.csv": "60de65d3ae13ba2c35f02a8856001b715ddaa1f7a77730ba53a61d3ba25ff616",
+    "results/fig5_wis_original_encoders_caption.txt": "ba04ad69ca45232b9a72aaff824888255eec2b110334aa3c4bf5ee64d3595de4",
+    "results/fig5_wis_latest_per_target.png": "37bdc4b7f37b2b3d36859f15e84b8b32b7ccb84509713ed2d94d069c163541d5",
+    "results/fig5_wis_current.png": "37bdc4b7f37b2b3d36859f15e84b8b32b7ccb84509713ed2d94d069c163541d5",
+    "results/fig5_wis_current.pdf": "2a7f005ab30a05bd5d72dbf4ad8ade36eb9b99e028cc5b3e51e4306e34123ce5",
+    "results/source_provenance.json": "45718545ce707cb1b26e4c47a46b98c4622163a78da6bf628d6ec47ed408b9a3",
+    "results/fig5_wis_latest_per_target.pdf": "2a7f005ab30a05bd5d72dbf4ad8ade36eb9b99e028cc5b3e51e4306e34123ce5",
+    "results/fig5_wis_current.svg": "30923a67c1dfc4a508df8d4baf91f38b5d9e00418e7436624f0c90f2d328a6b2",
+    "results/fig5_wis_latest_per_target.svg": "30923a67c1dfc4a508df8d4baf91f38b5d9e00418e7436624f0c90f2d328a6b2",
+    "results/fig5_wis_current_data.csv": "d0b09c0f49a2aef0bbe1571b20a0072f2e32dec768b321665e7f9254016db5cc",
+    "results/fig5_wis_latest_per_target_caption.txt": "4da2826b9fe770a3d3b8d9e4a61bf0ee829b4743de7d1a447ab9cfa0bca30c07",
+    "results/fig5_wis_original_encoders.pdf": "9bc54a78c16d649589cc4ea1cfa5055a3ee63cfa604b898ce8a189356ed2a64f",
+    "results/layout_provenance.json": "9145f6a901529ba152d8d52cbcb01f99df177b26fb4bd9350fc036ecc3c17c2c",
+    "results/fig5_wis_original_encoders.png": "c202a340a243e42950277b70d85af5c74d76e479fcf94e81c08b27e5fe48fa45",
+    "results/fig5_wis_original_encoders.svg": "5bd4a57212e1f1c64d78489df264516d3eb3fcb41619fa9fda6416cccd772c47",
+    "results/fig5_wis_latest_per_target_data.csv": "d0b09c0f49a2aef0bbe1571b20a0072f2e32dec768b321665e7f9254016db5cc",
+    "results/fig5_wis_current_caption.txt": "4da2826b9fe770a3d3b8d9e4a61bf0ee829b4743de7d1a447ab9cfa0bca30c07",
+    "results/qa/fig5_wis_current.png": "77723888c6f3a3da0174f60d45d1a699631804fb12aff3e13919416feeb9593e",
+    "results/qa/fig5_wis_original_encoders.png": "099a54b40a515b311dd86fc88aff55c81668a328f2ce222ff1e6ab80a454e378",
+    "inputs/fig5a_handoff_source_snapshot.json": "8211bc8665f70cd89dd2d56acac9952ed7a46e7268b27ae96dbe74e017ba14a7"
+  },
+  "visual_QA_passed": true,
+  "PDF_views_checked": [
+    "current main figure",
+    "original-encoder comparison",
+    "pooled WIS overview",
+    "21-panel calibration for r=0.025",
+    "21-panel calibration for r=2"
+  ],
+  "current_alias_matches_latest": true,
+  "changed_points_exactly": [
+    [
+      "a",
+      0.025
+    ],
+    [
+      "a",
+      2.0
+    ]
+  ],
+  "panel_b_matches_frozen_source_exactly": true,
+  "pdf_page_points": [
+    382.86,
+    172.98
+  ],
+  "rebuilds": [
+    {
+      "run": "r0.025_id1",
+      "selected_epoch": 103,
+      "epochs_completed": 133,
+      "encoder_sha256": "f069d7fc6f65ed7e53ebadce964962113a3e7523fc2f2515e077561efc40ce7b"
+    },
+    {
+      "run": "r2.0_id3009",
+      "selected_epoch": 103,
+      "epochs_completed": 133,
+      "encoder_sha256": "027bf8e02cb4f5183e94085f75f7c218ded7816696f7d6ffe459ef279c8d7b81"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+name: branchingmodel-figures
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - scipy=1.17.1
+  - pandas=3.0.1
+  - matplotlib=3.10.8
+  - geopandas=1.1.3
+  - shapely=2.1.2
+  - pillow=12.1.1
+  - jupyterlab
+  - nbformat

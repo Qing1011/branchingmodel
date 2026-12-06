@@ -1,0 +1,64 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7438363978428015,
+        -0.3319293426471993
+      ],
+      [
+        -0.3319293426471993,
+        1.899290112945917
+      ]
+    ],
+    "T_cal": [
+      1.023571432134637,
+      1.023571432134637
+    ],
+    "a": [
+      0.014238965173532327,
+      0.05552247995936289
+    ],
+    "alpha": 6.55503695502002,
+    "b": [
+      0.9924066217688897,
+      1.0205345014966716
+    ],
+    "epi_median": 0.0012251735453777542,
+    "rho": -0.27926163687489447
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.481009245924496,
+      "r_pre": 0.7942581750270835
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/checkpoints/empirical/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibration_bundle": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/manuscript_20261201/calibration/calibration.npz",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/manuscript_20261201/head/frozen_head.json",
+    "method": "temperature_export",
+    "predictor_id": "2a1e7dca1519bb1e68963dbb12f42aa100700d86d9774fc8502244be78a9c4de"
+  }
+}

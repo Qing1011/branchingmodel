@@ -1,0 +1,1078 @@
+{
+  "status": "actual_embedded_manuscript_source_identity_verified",
+  "date": "2026-11-26",
+  "figure_anchor": {
+    "manuscript": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/reply_revised_manuscript/superspreading_R3.docx",
+    "media_part": "word/media/image6.png",
+    "image_sha256": "ab5da95603b7a07f9a7f1582e71420ba5b06659a76e5241bd76a4f9b70e8f80a",
+    "extracted_unchanged_image": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/manuscript_figure_identity_20261126/actual_R3_embedded_Fig5.png"
+  },
+  "records": [
+    {
+      "panel": "a",
+      "true_r": 0.025,
+      "realization_index": 1,
+      "original_reported_median": 0.0351,
+      "replay_median": 0.035113185891612934,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/r0.025_seed123_20251005-220903_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.025/encoder_and_bayesian_head.pth",
+          "sha256": "29ca61197d34c6537d1c4e8cb089b9f26421b51dd3a0ea3fb8e74521c70f58a2"
+        },
+        "target": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-0.025/NewInf_r-0.025_1.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.025/target_true_r-0.025.npy.gz",
+          "sha256": "671c2b0af08135ec15124ffb2e5082286bb1f3b7806c2d0e3a76d3ab903f50fd"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_0.025.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.025/original_inference.out",
+          "sha256": "288bf3f87b2fadd985479828e49eac11ce504d671c895cb8973fc4ef5a9b7b9a"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r0.025_seed123_20251005-220903.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.025/original_training.log",
+          "sha256": "fb5d2e9e14e0d101d2b2d39169ab10326bcb962a1c940f86b68346df4be696c1"
+        }
+      },
+      "replay_mu": -3.3491785526275635,
+      "epistemic_variance": 0.00024165660386188392,
+      "acceptance_log_tolerance": 0.003882430450439134,
+      "original_reported_interval": [
+        0.0132,
+        0.0936
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-0.025/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.025/Rt_from_exact_target.npz",
+        "sha256": "ea3d189ec3438790daccddf6e1c3c0f1c13aee5868396c2723ffdc305a34efec",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-0.025_1.csv",
+          "sha256": "e79fb5ffcdb8518cc43ae4e3b460b3f738d206f534b22905aa411cdd2b605e4c",
+          "shape": [
+            60,
+            3142
+          ]
+        },
+        "archived_match_max_abs_error": 8.43769498715119e-15,
+        "training_generator_input_certified": false,
+        "pairing_status": "Target-matched archived trajectory independently reproduced.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-00",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.185,
+          "Bonferroni_p": 1.0,
+          "status": "not_rejected_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 0.025,
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    },
+    {
+      "panel": "a",
+      "true_r": 0.06,
+      "realization_index": 999,
+      "original_reported_median": 0.0598,
+      "replay_median": 0.059778078797187696,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/r0.06_seed123_20251005-212853_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.06/encoder_and_bayesian_head.pth",
+          "sha256": "ae82c75a259fa08aa6a75a577d72ccd5ef6ebffdc94927f7a6ecaa2acb1c4938"
+        },
+        "target": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-0.06/NewInf_r-0.06_999.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.06/target_true_r-0.06.npy.gz",
+          "sha256": "7b884303a47885f2ff51799f3ad38be7fd7aaf2e41701b4c88f36c9fcb0be90e"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_0.06.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.06/original_inference.out",
+          "sha256": "f4b71a33f6ca3fe53292c52e43f02c39b109aa92a23c3b3206d086bf08e343d7"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r0.06_seed123_20251005-212853.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.06/original_training.log",
+          "sha256": "2c1e7243c1cf9c2dbae9432a076d7aa9fc1cb8a5274fa3ee064836083e1f52c8"
+        }
+      },
+      "replay_mu": -2.8171162605285645,
+      "epistemic_variance": 0.00036034464551448764,
+      "acceptance_log_tolerance": 0.0038375560807855785,
+      "original_reported_interval": [
+        0.0224,
+        0.1593
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-0.06/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.06/Rt_from_exact_target.npz",
+        "sha256": "02863012a7821b8fb5072c9f09b2042638f2856e0321db831f2b0a6b48ab0cf8",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-0.06_999.csv",
+          "sha256": "0e6aeafe3d8f95762d0f13890cb308a318fd3675f31421db870bd04278e9f0cf",
+          "shape": [
+            60,
+            3142
+          ]
+        },
+        "archived_match_max_abs_error": 9.325873406851315e-15,
+        "training_generator_input_certified": false,
+        "pairing_status": "Target-matched archived trajectory independently reproduced.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-01",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.3775,
+          "Bonferroni_p": 1.0,
+          "status": "not_rejected_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 0.06,
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    },
+    {
+      "panel": "a",
+      "true_r": 0.1,
+      "realization_index": 1,
+      "original_reported_median": 0.2249,
+      "replay_median": 0.22486719027319188,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/r0.1_seed123_20251005-220901_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.1/encoder_and_bayesian_head.pth",
+          "sha256": "fefa8385ca711fd818b5dff5b9ea4440ee08dea16c50f08167b0ac266785d13a"
+        },
+        "target": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-0.1/NewInf_r-0.1_1.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.1/target_true_r-0.1.npy.gz",
+          "sha256": "25df4294dccf55ec60a5be01f31a09a50f62857c63d80c7933d9930657b3be1b"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_0.1.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.1/original_inference.out",
+          "sha256": "9e1910eac7d50f1f828875f7ed840d2fec8f0af792e93be3113ece38bb91c93b"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r0.1_seed123_20251005-220901.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.1/original_training.log",
+          "sha256": "06236e5e77ad72a1dddaa44d1b4354fd283e7faaa6149b6c53b849e1d72b8ce8"
+        }
+      },
+      "replay_mu": -1.4922453165054321,
+      "epistemic_variance": 0.00013605370304503595,
+      "acceptance_log_tolerance": 0.002066593944163029,
+      "original_reported_interval": [
+        0.0844,
+        0.5994
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-0.1/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.1/Rt_from_exact_target.npz",
+        "sha256": "930712eb5e2c0e06b1579b025d07cd313f28eed44f7c2d95998f311801fae35b",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-0.1_1.csv",
+          "sha256": "42f75ac066d3738d26e954683ae8e33be6bbbf4887089820ee98ac9c35463bf4",
+          "shape": [
+            60,
+            3142
+          ]
+        },
+        "archived_match_max_abs_error": 8.43769498715119e-15,
+        "training_generator_input_certified": false,
+        "pairing_status": "Target-matched archived trajectory independently reproduced.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-02",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.4325,
+          "Bonferroni_p": 1.0,
+          "status": "not_rejected_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 0.1,
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    },
+    {
+      "panel": "a",
+      "true_r": 0.286,
+      "realization_index": 999,
+      "original_reported_median": 0.1837,
+      "replay_median": 0.18365267457860301,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/r0.286_seed123_20251005-212853_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.286/encoder_and_bayesian_head.pth",
+          "sha256": "80844378ddd8f892d129e2c36aaa8caead739a3b6f41157ec71d369fe529b530"
+        },
+        "target": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-0.286/NewInf_r-0.286_999.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.286/target_true_r-0.286.npy.gz",
+          "sha256": "d70afbed90b2f68a32e0fab782d3f6ba2d7c4b7e98653d824877d0e5c8acd442"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_0.286.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.286/original_inference.out",
+          "sha256": "b7c13ed9d756991d9a8668e9dffd084bf8200ec462e1a2bb3c6c0f28eac878fc"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r0.286_seed123_20251005-212853.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.286/original_training.log",
+          "sha256": "03fc4686ecccc3dea013adeaa34590274e52a75d1fcdb5d9ed2ea3ff5a4872be"
+        }
+      },
+      "replay_mu": -1.6947089433670044,
+      "epistemic_variance": 0.00010034783667833835,
+      "acceptance_log_tolerance": 0.0018560692402588845,
+      "original_reported_interval": [
+        0.0689,
+        0.4894
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-0.286/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.286/Rt_from_exact_target.npz",
+        "sha256": "11a3d7e7e43e7a26d6ffca8d56d5a32197cd409297d73fa88636fb0f0a28c853",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-0.286.csv",
+          "sha256": "31a81da646ad8bcb47015450794eddbaaa1993895e22bf25d367787d8e849bdf",
+          "shape": [
+            60,
+            3142
+          ]
+        },
+        "archived_match_max_abs_error": 9.325873406851315e-15,
+        "training_generator_input_certified": false,
+        "pairing_status": "Target-matched archived trajectory independently reproduced.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-03",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.265,
+          "Bonferroni_p": 1.0,
+          "status": "not_rejected_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 0.3,
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    },
+    {
+      "panel": "a",
+      "true_r": 0.6,
+      "realization_index": 999,
+      "original_reported_median": 0.3198,
+      "replay_median": 0.3199375802245504,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/r0.6_seed123_20251005-212628_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.6/encoder_and_bayesian_head.pth",
+          "sha256": "415f6dac562e8320d3c866f38a2a93a5ce67394ed6b050db4e100070f088672e"
+        },
+        "target": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-0.6/NewInf_r-0.6_999.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.6/target_true_r-0.6.npy.gz",
+          "sha256": "6861ba72840b2dc5db2275f0a4a92af76413b2df86a5d3f2d4f7c7a60a3d06fe"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_0.6.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.6/original_inference.out",
+          "sha256": "651e39b369063abd0baa863a2bab532bfa69ae639d5b4845cd554db6038133bd"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r0.6_seed123_20251005-212628.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.6/original_training.log",
+          "sha256": "1a2444df981b5389e04d049fe42bb3107a719fa73df4f64bce1c2191efea3c36"
+        }
+      },
+      "replay_mu": -1.1396293640136719,
+      "epistemic_variance": 9.007744961309072e-05,
+      "acceptance_log_tolerance": 0.0016569929919726253,
+      "original_reported_interval": [
+        0.12,
+        0.8522
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-0.6/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-0.6/Rt_from_exact_target.npz",
+        "sha256": "c67cf45788d3219f60187093cb183fa884ba6917a98eeea2dd6c4c7221fde161",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-0.6_999.csv",
+          "sha256": "d22aad8b347ba72143da147c2810df9c8dc6e28a84eb10ca495171f14a420b6c",
+          "shape": [
+            60,
+            3142
+          ]
+        },
+        "archived_match_max_abs_error": 1.1546319456101628e-14,
+        "training_generator_input_certified": false,
+        "pairing_status": "Target-matched archived trajectory independently reproduced.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-04",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.5475,
+          "Bonferroni_p": 1.0,
+          "status": "not_rejected_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 0.6,
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    },
+    {
+      "panel": "a",
+      "true_r": 1.0,
+      "realization_index": 999,
+      "original_reported_median": 0.8216,
+      "replay_median": 0.8213937533847292,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/r1.0_seed123_20251005-212628_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-1.0/encoder_and_bayesian_head.pth",
+          "sha256": "bb531922fb79c3f73332711a7c47367791796bb7d145a41a7030bc1697f2b320"
+        },
+        "target": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-1.0/NewInf_r-1.0_999.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-1.0/target_true_r-1.0.npy.gz",
+          "sha256": "0e350d58fc38e73f34d338ae7277973884a89a6fc8505877665c16974819fb46"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_1.0.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-1.0/original_inference.out",
+          "sha256": "aa2986ad613cdd6cdcf21b67cc532955034f4d415348b112bdc673d1520426aa"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r1.0_seed123_20251005-212628.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-1.0/original_training.log",
+          "sha256": "a6d90f4a0a2855f982a9632991848012318dd4b2b2508dcee3221726592cf1a8"
+        }
+      },
+      "replay_mu": -0.19675268232822418,
+      "epistemic_variance": 5.341928408597596e-05,
+      "acceptance_log_tolerance": 0.001216487472655609,
+      "original_reported_interval": [
+        0.3083,
+        2.1892
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-1.0/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-1.0/Rt_from_exact_target.npz",
+        "sha256": "fe8a51bf164d711eb25fc743f100d09096bee44fad933acdf0219d2bbaf6886c",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-1.0_999.csv",
+          "sha256": "9c5a7877cfbfa015b2c8566e9f2681ce9b785543450d6d127459a90de45a209d",
+          "shape": [
+            60,
+            3142
+          ]
+        },
+        "archived_match_max_abs_error": 1.1102230246251565e-14,
+        "training_generator_input_certified": false,
+        "pairing_status": "Target-matched archived trajectory independently reproduced.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-05",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.7325,
+          "Bonferroni_p": 1.0,
+          "status": "not_rejected_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 1.0,
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    },
+    {
+      "panel": "a",
+      "true_r": 2.0,
+      "realization_index": 0,
+      "original_reported_median": 1.8006,
+      "replay_median": 1.8007250034086146,
+      "sources": {
+        "checkpoint": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/trained_model/trash_model/r2.0_seed123_20251005-220901_best_model.pth",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-2.0/encoder_and_bayesian_head.pth",
+          "sha256": "38a0d183518072f474409acd64a9ea5c28a591aa82c11e22fd35d726108b3f24"
+        },
+        "target": {
+          "source": "/Volumes/T7/Branching_data/maybe_trashed/branching_r-2.0/NewInf_r-2.0_0_wrong_one.npy.gz",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-2.0/target_true_r-2.0.npy.gz",
+          "sha256": "2d7e74ca037c980f9c1beab4e13f1e70c3f58091eebc6dc5df9a84f98b7a6314"
+        },
+        "inference_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/single_test/infer_r_single_2.0.out",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-2.0/original_inference.out",
+          "sha256": "98deaccbcb993b8e8cb92691e7fd0ac056564d08266cb7e07b0163e84cca783a"
+        },
+        "training_log": {
+          "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/training_log/train_r2.0_seed123_20251005-220901.log",
+          "frozen_copy": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-2.0/original_training.log",
+          "sha256": "b444737494843ad45133dbcce8cedfe8bc2a7abed73ef2a0f12d8be45c6df539"
+        }
+      },
+      "replay_mu": 0.5881893634796143,
+      "epistemic_variance": 3.7962626265652943e-05,
+      "acceptance_log_tolerance": 0.00100196853014493,
+      "original_reported_interval": [
+        0.6758,
+        4.798
+      ],
+      "readout": "blinear.weight_sampler.mu and blinear.bias_sampler.mu; sampler rho for parameter variance",
+      "preprocessing": "raw infection counts[:,10:59]; ELU; LayerNorm; model.eval()",
+      "historical_training_rt_status": "Not certified as-run: target-matched Rt is not proof of training-generator provenance.",
+      "historical_training_dataset_candidate": {
+        "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/gnn_inference_Rtx/r-2.0/dataset_49.pt",
+        "status": "Available context-labelled dataset; exact as-run content hash and random split not recorded. Not certified as the checkpoint input."
+      },
+      "national_epiestim_rt": {
+        "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-2.0/Rt_from_exact_target.npz",
+        "sha256": "bac09601b0467a82ff9cef3e4d4ea21b87dfe61c06f59e773742ce30911b6414",
+        "shape": [
+          60,
+          3142
+        ],
+        "definition": "EpiEstim national Rt inferred from this exact saved target, replicated across counties; not a known true generating Rt",
+        "inference_input": "national sum of saved target counts; panel-b reporting draw already fixed",
+        "archived_target_reference": null,
+        "archived_match_max_abs_error": null,
+        "training_generator_input_certified": false,
+        "pairing_status": "Reconstructed from verified original realization 0; no archived target-matched Rt file recovered.",
+        "role": "National EpiEstim estimate for the conditional training/calibration simulation grid, replicated identically across counties; not the spatial target-generating field."
+      },
+      "target_generating_Rtx": {
+        "shared_across_r_in_reference_generator_design": true,
+        "reference_generator": {
+          "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/_arxiv/branching_Rx.py",
+          "sha256": "19ad6900a40991ff602483962c3259e770519badf85bab857562d7574058a6e2"
+        },
+        "verified_as_run_field_path": null,
+        "manuscript_matched_field": {
+          "source": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "frozen": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/Rtx_population_logistic_manuscript.csv",
+            "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+          },
+          "identical_copies": [
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/codes/original_codes/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            },
+            {
+              "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/Rtx_p_synthetic.csv",
+              "sha256": "b588b45095e733046ff4c6e0f3b0f75b29109141110ec8fa8c8306750c6ef9f0"
+            }
+          ],
+          "shape": [
+            60,
+            3142
+          ],
+          "entries": 188520,
+          "maximum_absolute_formula_error": 4.440892098500626e-16,
+          "parameters": {
+            "R_init_min": 2.5,
+            "R_init_max": 4.0,
+            "R_floor": 1.5,
+            "k": 0.2,
+            "T": 60,
+            "t_mid": 30
+          },
+          "population": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/data/pop_new.csv",
+            "sha256": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e"
+          },
+          "generation_notebook": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/notebook_sythetic_Rtx/1_create_Rtx.ipynb",
+            "sha256": "1cf4e4144bf661763a8edf5debeff2a441dc260c9589b8e1b2df62827e90a360"
+          },
+          "zero_based_generation_cells": [
+            6,
+            7,
+            9
+          ],
+          "user_supplied_equations": {
+            "path": "/Users/qing/.codex/attachments/2fb9ce8b-36f5-4b4f-af85-f5014dc8fff8/codex-clipboard-68755d88-61d6-4e36-a61a-83901191df99.png",
+            "sha256": "773e9fcef587fe93911467b9ef67ded007b77ae4257bf0ffa80649be9f4376aa"
+          },
+          "manuscript_formula_match_verified": true,
+          "county_curves_cross": false,
+          "ordering_reason": "R(t,x)-R(t,y)=(R_init(x)-R_init(y))/(1+exp(k*(t-t_mid))); the denominator is positive.",
+          "exact_historical_driver_for_all_saved_targets_verified": false
+        },
+        "manuscript_formula_match_verified": true,
+        "county_curves_cross": false,
+        "status": "Spatial field matching the supplied manuscript equations(3)-(4) identified. Exact historical driver for each saved target remains separate provenance.",
+        "source_pool_exception": {
+          "target": {
+            "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/original_figure_frozen/a_r-2.0/target_true_r-2.0.npy.gz",
+            "sha256": "2d7e74ca037c980f9c1beab4e13f1e70c3f58091eebc6dc5df9a84f98b7a6314"
+          },
+          "identical_source_pool_target": {
+            "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/not use/source/branching_r-2.0/NewInf_r-2.0_0.npy.gz",
+            "sha256": "2d7e74ca037c980f9c1beab4e13f1e70c3f58091eebc6dc5df9a84f98b7a6314"
+          },
+          "exact_array_match": true,
+          "pool_generator": {
+            "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/not use/source/branching_Rx.py",
+            "sha256": "c6d82dc2f545769f302cbed112b4dc893a37a346ce2a3e23f6ae7f3825dbfd18"
+          },
+          "pool_driver": {
+            "path": "/Volumes/T7/Branching_data/branching_Rtx_simulation/not use/source/Rt_array_r-2.0.csv",
+            "sha256": "fbc831c6fd753b3493750650c37befbdcc216e5deebafa80b659b4fc92bcf41b"
+          },
+          "pool_driver_shape": [
+            61,
+            3124
+          ],
+          "pool_driver_spatially_uniform": true,
+          "limitation": "The saved r=2 target overlaps this pool, whose available code loads national Rt. This does not negate the manuscript-formula match, but it prevents certifying the exact historical driver of every saved target from current files alone."
+        },
+        "statistical_compatibility_check": {
+          "result_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/target_generation_check_20261125/results.json",
+          "latent_id": "latent-06",
+          "n_simulations_at_this_r": 399,
+          "joint_Monte_Carlo_p": 0.0025,
+          "Bonferroni_p": 0.0225,
+          "status": "inconsistent_at_familywise_0_05",
+          "exact_historical_reproduction_verified": false,
+          "does_not_prove_original_driver": true
+        }
+      },
+      "inference_pairing_status": "Original target/checkpoint/head replay verified; no replacement or retraining.",
+      "calibration_status": "No certified replacement panel-a calibration.",
+      "historical_display_r": 2.0,
+      "target_identity_note": "Recovered from misleading NewInf_r-2.0_0_wrong_one.npy.gz on T7. Frozen target is correct by replay/hash; nearby local realization-0 file differs.",
+      "historical_pool_overlap": "Exact target occurs in historical source pool; original fitting-split membership remains unknown.",
+      "figure_version": "actual_R3_embedded_manuscript_Fig5a"
+    }
+  ],
+  "canonical_registry": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/CLEAN_ORIGINAL_PAIRINGS.json",
+  "alternative_cleanbuild_registry": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/ALTERNATIVE_CLEANBUILD_FIG5A_SOURCES.json",
+  "recalibration_status": "The recent deterministic-cleanbuild WIS run does not apply to these manuscript VI predictors; valid recalibration remains outstanding."
+}

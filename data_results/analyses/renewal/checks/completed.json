@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "n_outbreaks": 2520,
+  "finished_utc": "2026-12-04T21:14:47.549851+00:00",
+  "artifact_sha256": {
+    "specification.json": "2b693442bc32bba81373d425a1bf0363fb00996418f31fa48fb5859cda26420f",
+    "code/generate_calibration.py": "e78fff77337d18825ef13d033fa905823e984674cafd04d888a71be6995ba8e8",
+    "code/source_snapshot/metapop_sim.py": "573e854592255140747ab1a8ee00c7ab2928caf6891ce0f9e784538dab3adc82",
+    "code/source_snapshot/gen_dataset.py": "3e0bbf5d065881a4a3a5ef2a94b44e561fa93b0d333c355d7e4b022441ade790",
+    "data/calibration_B/labels.csv": "dfbd82364375d3ec27b9cce570506c2c84b7753beb8ea06f6b6b78a08503ab10",
+    "results/simulator_validation.json": "095007130cdc68f41142acfc3b9d8b8de2bcaa740f4b9c0ff7c3fe689ed567c2",
+    "results/generation_manifest.json": "d04cd6e15dc15ebfef77abf0f1e541e381fecdc8293675745688a7dfb1a03243",
+    "results/historical_array_hashes.json": "a9d75c711d2e798dd77800030a559311ab77710bbbfdc87e49b9fc7521cfa556",
+    "results/validation.json": "f9a639793c1699bf4c502b52fcc1921dad756e330a9236549ba36a51ffd814d8"
+  }
+}

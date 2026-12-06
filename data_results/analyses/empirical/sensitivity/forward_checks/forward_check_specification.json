@@ -1,0 +1,22 @@
+{
+  "changepoint": "2020-03-15",
+  "independent_of_head_fitting_calibration_and_testing": true,
+  "integrates_posterior_parameter_uncertainty": false,
+  "latent_seed_base": 1000000000,
+  "method": "Forward simulation conditional on fitted pre/post median pair",
+  "n_per_arm": 200,
+  "observation_code_sha256": "6d5e431f4681961c20adab6ebc27840a2c68d23fb95e557457acc35cceaffdc9",
+  "prior_range": [
+    0.025,
+    20
+  ],
+  "reference_cases": 741484,
+  "reference_counties": 2730,
+  "report_day_ascertainment": true,
+  "reporting": "Poisson reporting surrogate, same delay kernel and ascertainment indexing as inference",
+  "reporting_seed_base": 1100000000,
+  "simulator_sha256": "ebf1db6e4abeb8ebca4d4e0a5bf5289a7bd8a16b603b986dbebc4e6fc556efd7",
+  "source_summary_sha256": "3c5900c276a5dec4d0c212f27697a2e41d513134f6544ba59ff6844ae9d69a4f",
+  "window_end": "2020-04-18",
+  "window_start": "2020-02-23"
+}

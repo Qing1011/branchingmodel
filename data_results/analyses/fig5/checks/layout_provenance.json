@@ -1,0 +1,58 @@
+{
+  "reference": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/audit/manuscript_figure_identity_20261126/actual_R3_embedded_Fig5.png",
+  "reference_sha256": "ab5da95603b7a07f9a7f1582e71420ba5b06659a76e5241bd76a4f9b70e8f80a",
+  "original_pixels": [
+    2127,
+    961
+  ],
+  "output_pixels": [
+    2127,
+    961
+  ],
+  "dpi": 400,
+  "original_png_recorded_dpi": [
+    399.9738,
+    399.9738
+  ],
+  "physical_size_inches": [
+    5.3175,
+    2.4025
+  ],
+  "pdf_page_points": [
+    382.86,
+    172.98
+  ],
+  "panel_offsets_pixels": [
+    0,
+    1167
+  ],
+  "axes_spines_pixels": {
+    "left": 245.5,
+    "right": 919.5,
+    "top": 39.5,
+    "bottom": 770.5
+  },
+  "panel_letters": "Exact glyphs and positions reused from original artwork; plots remain vector in PDF/SVG.",
+  "original_style": "Original 8pt axis labels/ticks, 6pt legend, 6pt point markers; no added panel titles.",
+  "predictive_values_and_captions_unchanged": true,
+  "protected_scientific_tables": {
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_original_encoders_data.csv": "60de65d3ae13ba2c35f02a8856001b715ddaa1f7a77730ba53a61d3ba25ff616",
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_original_encoders_caption.txt": "ba04ad69ca45232b9a72aaff824888255eec2b110334aa3c4bf5ee64d3595de4",
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_current_data.csv": "d0b09c0f49a2aef0bbe1571b20a0072f2e32dec768b321665e7f9254016db5cc",
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_latest_per_target_caption.txt": "4da2826b9fe770a3d3b8d9e4a61bf0ee829b4743de7d1a447ab9cfa0bca30c07",
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_latest_per_target_data.csv": "d0b09c0f49a2aef0bbe1571b20a0072f2e32dec768b321665e7f9254016db5cc",
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_final_wis_20261202/results/fig5_wis_current_caption.txt": "4da2826b9fe770a3d3b8d9e4a61bf0ee829b4743de7d1a447ab9cfa0bca30c07"
+  },
+  "y_limits": {
+    "a": [
+      0.01,
+      6
+    ],
+    "b": [
+      0.004,
+      40
+    ]
+  },
+  "layout_only": true,
+  "render_script_sha256": "64fdf7cae91ed341dee0719468490c46e4fcacb26bd8b25e234c0edba5c71b15"
+}

@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "n_training": 5040,
+  "n_checkpoint_selection": 630,
+  "validation_per_r": 30,
+  "max_epochs": 200,
+  "patience": 30,
+  "epochs_completed": 133,
+  "selected_epoch": 103,
+  "validation_log_r_mse": 0.19656830790518837,
+  "validation_log_r_rmse": 0.44336024619398207,
+  "validation_log_r_R2": 0.9511269993508111,
+  "cpu_reload_validation_mse": 0.196568672818361,
+  "maximum_cpu_mps_log_prediction_difference": 4.217028617858887e-05,
+  "training_epoch_seconds_total": 3314.780898715835,
+  "checkpoint_sha256": "027bf8e02cb4f5183e94085f75f7c218ded7816696f7d6ffe459ef279c8d7b81",
+  "by_training_r": [
+    {
+      "true_r": 0.025,
+      "n": 30,
+      "log_r_mse": 0.11191293597221375
+    },
+    {
+      "true_r": 0.033,
+      "n": 30,
+      "log_r_mse": 0.05848659574985504
+    },
+    {
+      "true_r": 0.05,
+      "n": 30,
+      "log_r_mse": 0.04131944105029106
+    },
+    {
+      "true_r": 0.067,
+      "n": 30,
+      "log_r_mse": 0.06931352615356445
+    },
+    {
+      "true_r": 0.1,
+      "n": 30,
+      "log_r_mse": 0.06602783501148224
+    },
+    {
+      "true_r": 0.133,
+      "n": 30,
+      "log_r_mse": 0.055736325681209564
+    },
+    {
+      "true_r": 0.2,
+      "n": 30,
+      "log_r_mse": 0.05091577768325806
+    },
+    {
+      "true_r": 0.286,
+      "n": 30,
+      "log_r_mse": 0.05867793411016464
+    },
+    {
+      "true_r": 0.37,
+      "n": 30,
+      "log_r_mse": 0.09353755414485931
+    },
+    {
+      "true_r": 0.5,
+      "n": 30,
+      "log_r_mse": 0.08710118383169174
+    },
+    {
+      "true_r": 0.667,
+      "n": 30,
+      "log_r_mse": 0.12763352692127228
+    },
+    {
+      "true_r": 1.0,
+      "n": 30,
+      "log_r_mse": 0.10575943440198898
+    },
+    {
+      "true_r": 1.333,
+      "n": 30,
+      "log_r_mse": 0.37642765045166016
+    },
+    {
+      "true_r": 2.0,
+      "n": 30,
+      "log_r_mse": 0.2878897488117218
+    },
+    {
+      "true_r": 2.5,
+      "n": 30,
+      "log_r_mse": 0.2639232575893402
+    },
+    {
+      "true_r": 3.333,
+      "n": 30,
+      "log_r_mse": 0.22770407795906067
+    },
+    {
+      "true_r": 5.0,
+      "n": 30,
+      "log_r_mse": 0.1703903079032898
+    },
+    {
+      "true_r": 7.4,
+      "n": 30,
+      "log_r_mse": 0.13304129242897034
+    },
+    {
+      "true_r": 10.0,
+      "n": 30,
+      "log_r_mse": 0.2950533330440521
+    },
+    {
+      "true_r": 13.333,
+      "n": 30,
+      "log_r_mse": 0.48759326338768005
+    },
+    {
+      "true_r": 20.0,
+      "n": 30,
+      "log_r_mse": 0.9594971537590027
+    }
+  ],
+  "interpretation": "Checkpoint-selection scores only; no independent test performance claim"
+}

@@ -1,0 +1,11 @@
+{
+  "completion_worker_pid": 21448,
+  "expected_sensitivity_arms": 5,
+  "original_encoder_training": false,
+  "pipeline_pid": 21318,
+  "source_code_sha256": {
+    "complete_si_fresh.py": "bb92fea8533a388391dc2f5e6ed4a23c44138a577a51e9e0a8f2b4d715fec4e8",
+    "si_fresh_refit.py": "c11a04e0db53b8524269f0e7bfe8adad4e6537603dc35b469b8abc2ead24eb31",
+    "si_fresh_summary.py": "9ec0724b4e72a29e776840accb49ec65ecb53c6179f6ef6a9c932ad1789f8223"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "calibration": 20261201,
+  "independent_test": 20261202,
+  "recorded_before_calibration_and_test_prediction": true,
+  "training": 1234
+}

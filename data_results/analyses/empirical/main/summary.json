@@ -1,0 +1,585 @@
+{
+  "calibrated_probabilities": {
+    "temperature": {
+      "brier": 0.14474657244016262,
+      "equality_note": "True pre=post cells are retained as event=false; grid-weighted reliability is design-specific.",
+      "n_equal": 200,
+      "reliability": [
+        {
+          "bin": 0,
+          "mean_probability": 0.03486967045640042,
+          "n": 254,
+          "observed_frequency": 0.015748031496062992,
+          "wilson95": [
+            0.006140701867073203,
+            0.03978464650341057
+          ]
+        },
+        {
+          "bin": 1,
+          "mean_probability": 0.15496323568080747,
+          "n": 175,
+          "observed_frequency": 0.14285714285714285,
+          "wilson95": [
+            0.09867274645920275,
+            0.20238417387533442
+          ]
+        },
+        {
+          "bin": 2,
+          "mean_probability": 0.24755351663084663,
+          "n": 233,
+          "observed_frequency": 0.22317596566523606,
+          "wilson95": [
+            0.17444829670006237,
+            0.2808835500030851
+          ]
+        },
+        {
+          "bin": 3,
+          "mean_probability": 0.34910681791903203,
+          "n": 217,
+          "observed_frequency": 0.271889400921659,
+          "wilson95": [
+            0.21704161856276827,
+            0.3346729891532575
+          ]
+        },
+        {
+          "bin": 4,
+          "mean_probability": 0.45229046208454754,
+          "n": 193,
+          "observed_frequency": 0.3005181347150259,
+          "wilson95": [
+            0.24024377037963646,
+            0.36857847437856534
+          ]
+        },
+        {
+          "bin": 5,
+          "mean_probability": 0.5467759881176686,
+          "n": 157,
+          "observed_frequency": 0.45222929936305734,
+          "wilson95": [
+            0.376443796061413,
+            0.5302966668143809
+          ]
+        },
+        {
+          "bin": 6,
+          "mean_probability": 0.6467846433354346,
+          "n": 138,
+          "observed_frequency": 0.5434782608695652,
+          "wilson95": [
+            0.46031976683478404,
+            0.6242817319073399
+          ]
+        },
+        {
+          "bin": 7,
+          "mean_probability": 0.7466883956387468,
+          "n": 129,
+          "observed_frequency": 0.6434108527131783,
+          "wilson95": [
+            0.5577047906344217,
+            0.720822713719032
+          ]
+        },
+        {
+          "bin": 8,
+          "mean_probability": 0.8533425928361396,
+          "n": 173,
+          "observed_frequency": 0.8670520231213873,
+          "wilson95": [
+            0.8084071942918261,
+            0.9097501928216214
+          ]
+        },
+        {
+          "bin": 9,
+          "mean_probability": 0.9591948800758838,
+          "n": 331,
+          "observed_frequency": 0.9758308157099698,
+          "wilson95": [
+            0.9530404206615372,
+            0.9877033005891843
+          ]
+        }
+      ]
+    },
+    "wis": {
+      "brier": 0.14542459380299746,
+      "equality_note": "True pre=post cells are retained as event=false; grid-weighted reliability is design-specific.",
+      "n_equal": 200,
+      "reliability": [
+        {
+          "bin": 0,
+          "mean_probability": 0.027191428390078074,
+          "n": 266,
+          "observed_frequency": 0.011278195488721804,
+          "wilson95": [
+            0.003842878211524821,
+            0.03262838481716209
+          ]
+        },
+        {
+          "bin": 1,
+          "mean_probability": 0.1580491834559779,
+          "n": 131,
+          "observed_frequency": 0.13740458015267176,
+          "wilson95": [
+            0.08871481554312766,
+            0.2067540941612196
+          ]
+        },
+        {
+          "bin": 2,
+          "mean_probability": 0.2510279406666003,
+          "n": 238,
+          "observed_frequency": 0.21008403361344538,
+          "wilson95": [
+            0.16314137136376655,
+            0.266236863977115
+          ]
+        },
+        {
+          "bin": 3,
+          "mean_probability": 0.34927084945144454,
+          "n": 222,
+          "observed_frequency": 0.2702702702702703,
+          "wilson95": [
+            0.21612648730614864,
+            0.33222924625744615
+          ]
+        },
+        {
+          "bin": 4,
+          "mean_probability": 0.45103769680823835,
+          "n": 215,
+          "observed_frequency": 0.3116279069767442,
+          "wilson95": [
+            0.25348157480111916,
+            0.3763874617310918
+          ]
+        },
+        {
+          "bin": 5,
+          "mean_probability": 0.5451662598375027,
+          "n": 163,
+          "observed_frequency": 0.49079754601226994,
+          "wilson95": [
+            0.4151526790080118,
+            0.5668661787674761
+          ]
+        },
+        {
+          "bin": 6,
+          "mean_probability": 0.6448982239975523,
+          "n": 134,
+          "observed_frequency": 0.5522388059701493,
+          "wilson95": [
+            0.46775745612816105,
+            0.6338085031977003
+          ]
+        },
+        {
+          "bin": 7,
+          "mean_probability": 0.7510626749435538,
+          "n": 138,
+          "observed_frequency": 0.6594202898550725,
+          "wilson95": [
+            0.5769936671468141,
+            0.7332118282409743
+          ]
+        },
+        {
+          "bin": 8,
+          "mean_probability": 0.8524781916795817,
+          "n": 173,
+          "observed_frequency": 0.8439306358381503,
+          "wilson95": [
+            0.7824508622659807,
+            0.8904682642418953
+          ]
+        },
+        {
+          "bin": 9,
+          "mean_probability": 0.960851442511647,
+          "n": 320,
+          "observed_frequency": 0.971875,
+          "wilson95": [
+            0.947420938061227,
+            0.9851341495417246
+          ]
+        }
+      ]
+    }
+  },
+  "conditional95": {
+    "log_r_post": [
+      {
+        "coverage95": 0.92,
+        "n": 200,
+        "true_r": 0.024999999105381383
+      },
+      {
+        "coverage95": 0.995,
+        "n": 200,
+        "true_r": 0.049999998305995476
+      },
+      {
+        "coverage95": 0.985,
+        "n": 200,
+        "true_r": 0.09999999680245637
+      },
+      {
+        "coverage95": 0.985,
+        "n": 200,
+        "true_r": 0.24999999904767284
+      },
+      {
+        "coverage95": 1.0,
+        "n": 200,
+        "true_r": 0.49999999904767284
+      },
+      {
+        "coverage95": 1.0,
+        "n": 200,
+        "true_r": 1.0
+      },
+      {
+        "coverage95": 0.995,
+        "n": 200,
+        "true_r": 2.0000000038093084
+      },
+      {
+        "coverage95": 0.995,
+        "n": 200,
+        "true_r": 5.000000150353914
+      },
+      {
+        "coverage95": 0.975,
+        "n": 200,
+        "true_r": 10.000000319754372
+      },
+      {
+        "coverage95": 0.925,
+        "n": 200,
+        "true_r": 20.000000677601832
+      }
+    ],
+    "log_r_pre": [
+      {
+        "coverage95": 0.945,
+        "n": 200,
+        "true_r": 0.024999999105381383
+      },
+      {
+        "coverage95": 0.975,
+        "n": 200,
+        "true_r": 0.049999998305995476
+      },
+      {
+        "coverage95": 0.985,
+        "n": 200,
+        "true_r": 0.09999999680245637
+      },
+      {
+        "coverage95": 1.0,
+        "n": 200,
+        "true_r": 0.24999999904767284
+      },
+      {
+        "coverage95": 0.98,
+        "n": 200,
+        "true_r": 0.49999999904767284
+      },
+      {
+        "coverage95": 0.985,
+        "n": 200,
+        "true_r": 1.0
+      },
+      {
+        "coverage95": 0.985,
+        "n": 200,
+        "true_r": 2.0000000038093084
+      },
+      {
+        "coverage95": 0.99,
+        "n": 200,
+        "true_r": 5.000000150353914
+      },
+      {
+        "coverage95": 0.96,
+        "n": 200,
+        "true_r": 10.000000319754372
+      },
+      {
+        "coverage95": 0.88,
+        "n": 200,
+        "true_r": 20.000000677601832
+      }
+    ]
+  },
+  "cv": {
+    "adaptive_8_tanh": 0.7161753978497398,
+    "constant": 0.7347223320427829
+  },
+  "independent_test_n": 2000,
+  "manuscript_predictor_check": {
+    "baseline_source": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/results/empirical/headline.json",
+      "sha256": "7d321b71d9f8bdc5f7b7ce346d8ca8348f6febea24b3132bef8b1c34d787aece"
+    },
+    "criterion": "Both medians within 5% of original CUDA/bfloat16 results; no target-based parameter adjustment",
+    "head_sha256": "2edb511c7447a0cb521971e23dd4bca936a00cee0b71651d85badcf3a0e348d7",
+    "manuscript_checkpoint": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/checkpoints/empirical/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "sha256": "5ac98cc12f951f23f73836e866f1ffb8cf3060ee237d311d0453171dc8a7000b"
+    },
+    "note": "This is a local reconstruction of the original Bayesian head, not bitwise reproduction of archived CUDA predictions. WIS will preserve this frozen predictor exactly.",
+    "original_cluster_job": 12570262,
+    "original_medians": [
+      0.0513797862346943,
+      2.797138233573902
+    ],
+    "original_precision": {
+      "T_window": 56,
+      "amp": true,
+      "ckpt": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/models/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "device": "cuda",
+      "host": "ins089",
+      "tau": 21
+    },
+    "original_ratio": 54.44044124272999,
+    "passed": true,
+    "predictor_id": "2a1e7dca1519bb1e68963dbb12f42aa100700d86d9774fc8502244be78a9c4de",
+    "real_input": {
+      "alpha": 0.12,
+      "cases": 741484.0,
+      "counties": 2730,
+      "normalization": "scalar",
+      "window_start": "2020-02-23"
+    },
+    "reconstructed_medians": [
+      0.05138733572428785,
+      2.7950524953743607
+    ],
+    "reconstructed_precision": {
+      "amp": true,
+      "device": "mps",
+      "numpy_version": "2.2.6",
+      "torch_threads": 4,
+      "torch_version": "2.10.0"
+    },
+    "reconstructed_ratio": 54.39185464626646,
+    "relative_difference": [
+      0.00014693501368534534,
+      -0.000745668617484152
+    ]
+  },
+  "means_unchanged": true,
+  "real": {
+    "alpha": 0.12,
+    "alpha_index": "report",
+    "alpha_post": 0.125,
+    "alpha_pre": 0.06,
+    "epi_median": 0.0012251735453777542,
+    "epistemic": 0.002150287485348848,
+    "jhu_cases": 741484.0,
+    "jhu_counties": 2730,
+    "joint_wis": {
+      "columns": [
+        "log_r_pre",
+        "log_r_post",
+        "log_ratio"
+      ],
+      "covariance_log": [
+        [
+          [
+            0.08361627141935021,
+            -0.12657778734393452
+          ],
+          [
+            -0.12657778734393452,
+            2.4798897593869
+          ]
+        ]
+      ],
+      "lower95": [
+        [
+          0.029155372355710307,
+          0.12762807882554833,
+          2.027541461349521
+        ]
+      ],
+      "median": [
+        [
+          0.05138733572428785,
+          2.7950524953743607,
+          54.391854646266474
+        ]
+      ],
+      "mu_log": [
+        [
+          -2.968363523566211,
+          1.027850888317755
+        ]
+      ],
+      "p_post_gt_pre": [
+        0.9913699766365948
+      ],
+      "upper95": [
+        [
+          0.09057192755500776,
+          61.211596411922095,
+          1459.1434544038548
+        ]
+      ]
+    },
+    "ood_ratio": 1.7550880799387945,
+    "p_post_gt_pre": 0.9913699766365948,
+    "p_post_gt_pre_prior": 0.5000000000000001,
+    "p_post_gt_pre_shift": 0.49136997663659465,
+    "r_post": {
+      "ci": [
+        0.1276280788255482,
+        61.21159641192215
+      ],
+      "ci_truncated_to_prior": [
+        0.1276280788255482,
+        20.0
+      ],
+      "median": 2.7950524953743607,
+      "near_saturation": false,
+      "outside_prior": true,
+      "prior": [
+        0.025,
+        20.0
+      ]
+    },
+    "r_pre": {
+      "ci": [
+        0.029155372355710297,
+        0.0905719275550078
+      ],
+      "ci_truncated_to_prior": [
+        0.029155372355710297,
+        0.0905719275550078
+      ],
+      "median": 0.05138733572428785,
+      "near_saturation": false,
+      "outside_prior": false,
+      "prior": [
+        0.025,
+        20.0
+      ]
+    },
+    "ratio": {
+      "ci": [
+        2.0275414613495184,
+        1459.1434544038573
+      ],
+      "median": 54.391854646266474
+    },
+    "real_normalisation": "scalar",
+    "window_offset": 2,
+    "window_start": "2020-02-23",
+    "wis_test_report_sha256": "7125ab8657f5f823134ab90f369396ccf003e0b60c506c81fbc6d6869756516f"
+  },
+  "selected_calibrator": "adaptive_8_tanh",
+  "sources": {
+    "checkpoint": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/checkpoints/empirical/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "sha256": "5ac98cc12f951f23f73836e866f1ffb8cf3060ee237d311d0453171dc8a7000b"
+    },
+    "feature_code": {
+      "eval_jhu": "8625cd4ddadd44966cd38c57b8b20c889ccce9df2b1ef5dfb4e3aff22af7f232",
+      "gnn_tv_det": "d4cdf47ccba18fd918180755f4ab3683412a7c492ce738d743bd82fa31c07ad3",
+      "obs_layer": "6d5e431f4681961c20adab6ebc27840a2c68d23fb95e557457acc35cceaffdc9",
+      "wis_workflow": "d8aa892c5cbd2df21e9369d6e75ae665152258d7951491b3ecc2da903ff7d4e9"
+    },
+    "mobility": {
+      "path": "/Volumes/T7/Branching_data/real_simulation/mobility_rebuild/A_t_rebuilt_2020-02-23_56d.pt",
+      "sha256": "7a85f67fd919d6a02d1d06689ee88b5d5f35e9aefe92d4e13ac234dd83677be7"
+    },
+    "training": {
+      "path": "/Volumes/T7/Branching_data/real_simulation/two_phase_sim/sim_out_seedc_x2348_m10_tau0_r20/simulation_real_jhu56_train.pt",
+      "sha256": "5af6da170b6e2e36678196d269cad374e3bb1d513d3c01173e5771d5d2e95ac8"
+    }
+  },
+  "summary": [
+    {
+      "parameter": "Pre-lockdown r",
+      "relative_reduction_percent": 6.346755813228134,
+      "temperature95": {
+        "coverage": 0.9195,
+        "mean_width_log": 3.4377052157292636,
+        "nominal": 0.95,
+        "wilson95": [
+          0.9067565315069778,
+          0.9306350658240509
+        ]
+      },
+      "temperature_wis": 0.4722027055845585,
+      "wis95": {
+        "coverage": 0.9685,
+        "mean_width_log": 3.475462689398525,
+        "nominal": 0.95,
+        "wilson95": [
+          0.9599017692818405,
+          0.9753019574156255
+        ]
+      },
+      "wis_calibrated_wis": 0.44223315291765003
+    },
+    {
+      "parameter": "Post-lockdown r",
+      "relative_reduction_percent": 1.968621434206519,
+      "temperature95": {
+        "coverage": 0.9575,
+        "mean_width_log": 5.648896429151142,
+        "nominal": 0.95,
+        "wilson95": [
+          0.9477470814477515,
+          0.965498820289902
+        ]
+      },
+      "temperature_wis": 0.7522307256323217,
+      "wis95": {
+        "coverage": 0.9775,
+        "mean_width_log": 5.797642445422101,
+        "nominal": 0.95,
+        "wilson95": [
+          0.9700270953304039,
+          0.9831421245159996
+        ]
+      },
+      "wis_calibrated_wis": 0.7374221503328366
+    },
+    {
+      "parameter": "Post/pre ratio",
+      "relative_reduction_percent": 1.093657828685557,
+      "temperature95": {
+        "coverage": 0.954,
+        "mean_width_log": 7.387418081905337,
+        "nominal": 0.95,
+        "wilson95": [
+          0.9439163444279334,
+          0.9623429766406889
+        ]
+      },
+      "temperature_wis": 0.9743686010877916,
+      "wis95": {
+        "coverage": 0.9745,
+        "mean_width_log": 7.696923359396107,
+        "nominal": 0.95,
+        "wilson95": [
+          0.9666286379543997,
+          0.9805520841756913
+        ]
+      },
+      "wis_calibrated_wis": 0.963712342601741
+    }
+  ]
+}

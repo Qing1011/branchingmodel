@@ -1,0 +1,81 @@
+{
+  "role": "fresh_WIS_calibration_only",
+  "created_utc": "2026-12-04T21:13:16.439059+00:00",
+  "n_outbreaks": 2520,
+  "grid_r": [
+    0.025,
+    0.033,
+    0.05,
+    0.067,
+    0.1,
+    0.133,
+    0.2,
+    0.286,
+    0.37,
+    0.5,
+    0.667,
+    1.0,
+    1.333,
+    2.0,
+    2.5,
+    3.333,
+    5.0,
+    7.4,
+    10.0,
+    13.333,
+    20.0
+  ],
+  "realizations_per_r": 120,
+  "generating_model": "renewal/NB metapopulation benchmark",
+  "mode": "theirmodel",
+  "reproduction_number": 2.5,
+  "horizon_days": 60,
+  "counties": 3142,
+  "initial_seed_counties": [
+    1858,
+    228,
+    1229,
+    2969
+  ],
+  "initial_seed_counts": [
+    50,
+    50,
+    20,
+    20
+  ],
+  "generation_interval": "Original discretized Gamma: mean=6.0, sd=2.6, K=40",
+  "observation": "Fully observed true daily infections; no reporting thinning",
+  "acceptance_rule": "Same as archived generator: at least five counties ever infected",
+  "seed_base": 2000000000,
+  "seed_stride": 10000,
+  "seed_definition": "seed_base + (grid_index*120 + realization)*seed_stride + retry",
+  "max_attempts_per_outbreak": 10000,
+  "retry_note": "Fresh non-overlapping blocks; every attempted seed is reserved within its outbreak block",
+  "historical_generator_seed_definition": "1000 + parameter_index*100000 + realization; dud retries increment by 777",
+  "feature_window_zero_based": [
+    10,
+    59
+  ],
+  "feature_transform": "log1p(integer infections converted to float32)",
+  "storage": "NewInf_<idx>.npy.gz, int32, county x day; labels.csv has idx,r",
+  "workers": 4,
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:37:53) [Clang 19.1.7 ]",
+  "numpy": "2.2.6",
+  "scipy": "1.15.2",
+  "source_sha256": {
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/code/metapop_sim.py": "573e854592255140747ab1a8ee00c7ab2928caf6891ce0f9e784538dab3adc82",
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/code/gen_dataset.py": "3e0bbf5d065881a4a3a5ef2a94b44e561fa93b0d333c355d7e4b022441ade790",
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/data/W_avg.npy": "b32d1d31538e6acc721cdbfb0da2e878daba97843719f58fa487d4f47626fdf4",
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/data/pop_new.csv": "bfcf85aaa6d8437ecc0d035b171d39a949a3098e88d54f08686586af07e5233e",
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/data/train_B_cluster/labels.csv": "729d61e8ead8c8e594f20028a57b819771232525bdfbf85755976633e5ebfa2d",
+    "communications medicine review/item2_renewal/train_dgp_experiment_metapop/data/test_B_cluster/labels.csv": "4df81f39b1206ec10125108788cc1f118e042e2c30c68a6ee0dd780dd7c8baf6",
+    "communications medicine review_R2/fig5a_val30_grid21_20261202/runs/r0.025_id1/config.json": "9b661c35141e67fbcbf71d86c03dab09592586311e837bb7dfb76bdc82d6b604"
+  },
+  "source_snapshot_sha256": {
+    "gen_dataset.py": "3e0bbf5d065881a4a3a5ef2a94b44e561fa93b0d333c355d7e4b022441ade790",
+    "metapop_sim.py": "573e854592255140747ab1a8ee00c7ab2928caf6891ce0f9e784538dab3adc82"
+  },
+  "predictor_changed": false,
+  "WIS_fitted": false,
+  "scope": "Generate calibration data only. No model fitting, WIS optimization, comparator rerun or manuscript edits."
+}

@@ -1,0 +1,15 @@
+{
+  "source_table_sha256": "143021b4c6846ec456446a91cd2d7681946d25c22e128145a5c1dc954640a52c",
+  "style": "21 solid r curves in 3 families; shared segmented colorbar; dashed ideal diagonal",
+  "curve_line_width_pt": 0.8,
+  "marker_size_pt": 4,
+  "wis_only_annotations": "No overall title, subtitle, or gray explanatory text beneath colorbar",
+  "files": {
+    "fig4_calibration_temperature120_test200.png": "64d03267ed407deeeceaf095f6bb9b19d7aee60552cc882891a9c40745d1c743",
+    "fig4_calibration_temperature120_test200.pdf": "1f555631e76c7d2117e82d371f49bcbe3da8cd75417cffea96e64be88bd7bf5d",
+    "fig4_calibration_wis120_test200.png": "3764151657ecbfa6c701b847d249499097ae6da3a9299b76da5da7b18fb38572",
+    "fig4_calibration_wis120_test200.pdf": "31f2ff1b2df1d2eacd109567924a5a3ad9ae15575968643d7a8d81c9cd77018b",
+    "fig4_calibration_comparison_test200.png": "c16b5e0bcfd1dd63d960bc0029c614fd477d32e402f5f401bd7e083b3cd518a9",
+    "fig4_calibration_comparison_test200.pdf": "0856ff9229afc4371098a8838e9e759e9b581939dca4c86b2c31360e08abf8e5"
+  }
+}

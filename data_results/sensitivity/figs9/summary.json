@@ -1,0 +1,82 @@
+{
+  "report_role": "evaluation_only_no_refitting",
+  "n_original": 18200,
+  "n_repeat": 18200,
+  "n_conditions_per_dataset": 91,
+  "levels": [
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6000000000000001,
+    0.7000000000000001,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "findings": {
+    "current_figS5": {
+      "worst": {
+        "dataset": "current_figS5",
+        "method": "temperature",
+        "axis": "baseline",
+        "sigma": 0.0,
+        "r_true": 2.0,
+        "n": 200,
+        "coverage95": 0.885,
+        "coverage95_wilson_lo": 0.8333528310151243,
+        "coverage95_wilson_hi": 0.9221362676743804,
+        "mean_wis_common11": 0.2951149453717183,
+        "mean_wis_historical5": 0.2711102826929903,
+        "log_bias": 0.38158646914431105,
+        "log_rmse": 0.5827853267114718,
+        "mean_log_width95": 2.0112356137982967,
+        "mean_width95": 7.652560891748173,
+        "mean_abs_coverage_error": 0.05181818181818185
+      },
+      "cells_below_nominal": 8,
+      "n_cells": 91
+    },
+    "frozen_wis_repeat": {
+      "worst": {
+        "dataset": "frozen_wis_repeat",
+        "method": "wis_adaptive",
+        "axis": "size",
+        "sigma": 0.5,
+        "r_true": 0.025,
+        "n": 200,
+        "coverage95": 0.77,
+        "coverage95_wilson_lo": 0.7069169563469642,
+        "coverage95_wilson_hi": 0.8229065674093119,
+        "mean_wis_common11": 0.22579018574596643,
+        "mean_wis_historical5": 0.21299320306215155,
+        "log_bias": 0.23265518234788526,
+        "log_rmse": 0.532178123870414,
+        "mean_log_width95": 0.8901315084211561,
+        "mean_width95": 0.04932059890558135,
+        "mean_abs_coverage_error": 0.14181818181818182
+      },
+      "cells_below_nominal": 41,
+      "n_cells": 91
+    }
+  },
+  "original_95_coverage_reproduced": true,
+  "paired_means_unchanged": true,
+  "sources": {
+    "current_figS5": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/results/sensitivity/results_final.csv",
+      "sha256": "959512fad34dbfecfb76d873e66fc9dd124084ddc995a668a3e35a7f9f5ab85a"
+    },
+    "identical_local_source": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review/item1_sensitivity/results_final.csv",
+      "sha256": "959512fad34dbfecfb76d873e66fc9dd124084ddc995a668a3e35a7f9f5ab85a"
+    },
+    "wis_repeat": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/outputs/wis_perturbation_repeat/results_all.csv",
+      "sha256": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221"
+    }
+  },
+  "limitation": "Archived sensitivity predictor family; later Fig5a rebuilds require their own matching sensitivity evaluation."
+}

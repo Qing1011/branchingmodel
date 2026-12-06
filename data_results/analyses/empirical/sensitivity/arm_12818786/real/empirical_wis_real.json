@@ -1,0 +1,186 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7509737529766269,
+        -0.34303951295442464
+      ],
+      [
+        -0.34303951295442464,
+        1.8126824591454231
+      ]
+    ],
+    "T_cal": [
+      0.9828477293137007,
+      0.9828477293137007
+    ],
+    "a": [
+      0.043228639001755026,
+      -0.01569186495464121
+    ],
+    "alpha": 3.9340243719718173,
+    "b": [
+      1.0145274231931993,
+      1.001617033694242
+    ],
+    "epi_median": 0.0013009377140630182,
+    "rho": -0.2940159572957524
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.5046713168867404,
+      "r_pre": 0.805456382087761
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "real": {
+    "alpha": 0.12,
+    "alpha_index": "report",
+    "alpha_post": 0.125,
+    "alpha_pre": 0.06,
+    "epi_median": 0.0013009377140630182,
+    "epistemic": 0.0041435879686394774,
+    "jhu_cases": 741484.0,
+    "jhu_counties": 2730,
+    "joint_wis": {
+      "columns": [
+        "log_r_pre",
+        "log_r_post",
+        "log_ratio"
+      ],
+      "covariance_log": [
+        [
+          [
+            0.09608451074295277,
+            -0.12913769595210384
+          ],
+          [
+            -0.1291376959521038,
+            2.038321417741971
+          ]
+        ]
+      ],
+      "lower95": [
+        [
+          0.03739836585395837,
+          0.13234118452861077,
+          1.526111498762416
+        ]
+      ],
+      "median": [
+        [
+          0.06866000616480952,
+          2.1724696113311928,
+          31.640976059868947
+        ]
+      ],
+      "mu_log": [
+        [
+          -2.6785884011650984,
+          0.7758645901798055
+        ]
+      ],
+      "p_post_gt_pre": [
+        0.9872336864261809
+      ],
+      "upper95": [
+        [
+          0.12605354108146719,
+          35.66255076957671,
+          656.0145617361987
+        ]
+      ]
+    },
+    "ood_ratio": 3.1850779048433058,
+    "p_post_gt_pre": 0.9872336864261809,
+    "p_post_gt_pre_prior": 0.5000000000000001,
+    "p_post_gt_pre_shift": 0.4872336864261808,
+    "r_post": {
+      "ci": [
+        0.13234118452861066,
+        35.66255076957675
+      ],
+      "ci_truncated_to_prior": [
+        0.13234118452861066,
+        20.0
+      ],
+      "median": 2.1724696113311928,
+      "near_saturation": false,
+      "outside_prior": true,
+      "prior": [
+        0.025,
+        20.0
+      ]
+    },
+    "r_pre": {
+      "ci": [
+        0.03739836585395837,
+        0.12605354108146719
+      ],
+      "ci_truncated_to_prior": [
+        0.03739836585395837,
+        0.12605354108146719
+      ],
+      "median": 0.06866000616480952,
+      "near_saturation": false,
+      "outside_prior": false,
+      "prior": [
+        0.025,
+        20.0
+      ]
+    },
+    "ratio": {
+      "ci": [
+        1.5261114987624147,
+        656.0145617361993
+      ],
+      "median": 31.640976059868947
+    },
+    "real_normalisation": "scalar",
+    "window_offset": 2,
+    "window_start": "2020-02-23",
+    "wis_test_report_sha256": "8467d852cfbb756cfd749e24153974ea7182f9526b91b886b9a269e3f787dfb1"
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/checkpoints/det_tv_jhu56_seedc_x2384_m10_tau0_a006_0125_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibrator_sha256": "38ef4f341e2dbef5e53b7c88397f8a1143fe69a5074b93e469e616a257f526af",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12818786/head/frozen_head.json",
+    "levels": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "limitations": "Three projection scores do not establish full joint calibration; WIS minimization does not guarantee nominal coverage.",
+    "method": "joint_wis",
+    "predictor_id": "b8ab42d2a6c162f84f3dbb189b0dd9f7b50246cb054273c81a445a8d7845a912"
+  }
+}

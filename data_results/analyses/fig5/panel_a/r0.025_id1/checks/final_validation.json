@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "n_fit": 5040,
+  "n_selection": 630,
+  "n_calibration": 2520,
+  "n_unique_seed_keys": 8190,
+  "all_simulations_generated_fresh": false,
+  "all_used_simulations_reused_unchanged": true,
+  "input_code_cache_encoder_head_and_calibrator_hashes_pass": true,
+  "encoder_cpu_mps_reload_verified": true,
+  "calibration_disjoint_from_fitting_and_selection": true,
+  "target_unchanged": true,
+  "original_checkpoint_unchanged": true,
+  "median_unchanged_by_calibration": true,
+  "torch_version": "2.2.2",
+  "numpy_version": "1.26.4",
+  "pyg_version": "2.7.0",
+  "independent_test_results": false,
+  "temperature_multiplier": 1.0
+}

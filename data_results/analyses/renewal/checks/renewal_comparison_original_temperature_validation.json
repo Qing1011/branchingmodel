@@ -1,0 +1,174 @@
+{
+  "source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/results/renewal_benchmark/compare_boxplot.csv",
+  "source_sha256": "7163bb50e1870242d734fb921977819f998ed865cadfbf281f8f96443d989da3",
+  "gnn_uncertainty": "BLL-GNN (temperature)",
+  "n_test": 400,
+  "n_per_r": 50,
+  "displayed_r": [
+    0.025,
+    0.06,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "omitted_r": 0.286,
+  "omission_reason": "Original layout omits the near-duplicate 0.286 category",
+  "point_estimates_unchanged": true,
+  "comparator_intervals_unchanged": true,
+  "calibration_outbreaks_used_in_this_plot": false,
+  "plotted_coverage": [
+    {
+      "method": "gnn",
+      "true_r": 0.025,
+      "n": 50,
+      "n_covered": 43,
+      "coverage95": 0.86
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.06,
+      "n": 50,
+      "n_covered": 49,
+      "coverage95": 0.98
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.1,
+      "n": 50,
+      "n_covered": 48,
+      "coverage95": 0.96
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.3,
+      "n": 50,
+      "n_covered": 49,
+      "coverage95": 0.98
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.6,
+      "n": 50,
+      "n_covered": 50,
+      "coverage95": 1.0
+    },
+    {
+      "method": "gnn",
+      "true_r": 1.0,
+      "n": 50,
+      "n_covered": 50,
+      "coverage95": 1.0
+    },
+    {
+      "method": "gnn",
+      "true_r": 2.0,
+      "n": 50,
+      "n_covered": 47,
+      "coverage95": 0.94
+    },
+    {
+      "method": "national",
+      "true_r": 0.025,
+      "n": 50,
+      "n_covered": 38,
+      "coverage95": 0.76
+    },
+    {
+      "method": "national",
+      "true_r": 0.06,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "national",
+      "true_r": 0.1,
+      "n": 50,
+      "n_covered": 43,
+      "coverage95": 0.86
+    },
+    {
+      "method": "national",
+      "true_r": 0.3,
+      "n": 50,
+      "n_covered": 42,
+      "coverage95": 0.84
+    },
+    {
+      "method": "national",
+      "true_r": 0.6,
+      "n": 50,
+      "n_covered": 41,
+      "coverage95": 0.82
+    },
+    {
+      "method": "national",
+      "true_r": 1.0,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "national",
+      "true_r": 2.0,
+      "n": 50,
+      "n_covered": 43,
+      "coverage95": 0.86
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.025,
+      "n": 50,
+      "n_covered": 35,
+      "coverage95": 0.7
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.06,
+      "n": 50,
+      "n_covered": 44,
+      "coverage95": 0.88
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.1,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.3,
+      "n": 50,
+      "n_covered": 38,
+      "coverage95": 0.76
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.6,
+      "n": 50,
+      "n_covered": 38,
+      "coverage95": 0.76
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 1.0,
+      "n": 50,
+      "n_covered": 37,
+      "coverage95": 0.74
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 2.0,
+      "n": 50,
+      "n_covered": 23,
+      "coverage95": 0.46
+    }
+  ],
+  "outputs": {
+    "png": "5d143167b8e190a51f9e4f1bbf0250357a52d877c888bbd76b936266cda17ed3",
+    "pdf": "02c353cea760f20aff643559ce2e7ba198c454102d3cf6659bb8df78c81aee21"
+  }
+}

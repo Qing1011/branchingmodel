@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "n_exact_replays": 6,
+  "replays": [
+    {
+      "dataset": "train_B_cluster",
+      "idx": 0,
+      "r": 1.6317303772317588,
+      "seed": 1000,
+      "retries": 0,
+      "exact_array_match": true,
+      "array_sha256": "acb92d42cccddfe040dac74d632bf8d939acedc5e0638b014ab58861b16c8dff"
+    },
+    {
+      "dataset": "train_B_cluster",
+      "idx": 1234,
+      "r": 0.08656910684118356,
+      "seed": 123401000,
+      "retries": 0,
+      "exact_array_match": true,
+      "array_sha256": "442e8b967308b737ddb56ad59b7f1a7b7f0b14f1b1bba2063cceaa68558281fc"
+    },
+    {
+      "dataset": "train_B_cluster",
+      "idx": 6299,
+      "r": 10.190869068651542,
+      "seed": 629901000,
+      "retries": 0,
+      "exact_array_match": true,
+      "array_sha256": "cb901b79167164ce4faba30b09b63f6671fe40c6e635f7c1b43aa858d3b69b62"
+    },
+    {
+      "dataset": "test_B_cluster",
+      "idx": 0,
+      "r": 0.025,
+      "seed": 1000,
+      "retries": 0,
+      "exact_array_match": true,
+      "array_sha256": "de3821ae376b538c5a38560e94fde75f4444bda1a92534dd5261c5bc58e10f5e"
+    },
+    {
+      "dataset": "test_B_cluster",
+      "idx": 175,
+      "r": 0.286,
+      "seed": 301025,
+      "retries": 0,
+      "exact_array_match": true,
+      "array_sha256": "307c83e94117f7f79dc41792bd0d1174b0c95ef2fafe122839b19c632584e8df"
+    },
+    {
+      "dataset": "test_B_cluster",
+      "idx": 399,
+      "r": 2.0,
+      "seed": 701049,
+      "retries": 0,
+      "exact_array_match": true,
+      "array_sha256": "8ab49b27447d51944c022431b8a45303f1d4a6e095b887fae20b7305c1ce306d"
+    }
+  ],
+  "simulator_source_unchanged": true,
+  "full_historical_array_identity_check": "To be completed after generation",
+  "finished_utc": "2026-12-04T21:13:17.429368+00:00"
+}

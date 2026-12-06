@@ -1,0 +1,103 @@
+{
+  "renderer": "Original draw_panel, panel and compose functions imported without modification",
+  "method": "wis120",
+  "calibration_outbreaks_per_condition": 120,
+  "test_outbreaks_per_condition": 200,
+  "total_test_outbreaks": 12600,
+  "displayed_outbreaks_per_condition": 60,
+  "display_selection": {
+    "method": "Uniform sampling without replacement within each (R0, true_r) group; no selection on predictions or coverage",
+    "seed": 20261122,
+    "rng": "numpy.default_rng/PCG64"
+  },
+  "evaluation": "Coverage and test summary use all 200 test outbreaks per condition",
+  "axes_limits": [
+    0.012,
+    70
+  ],
+  "interval_note": "95% WIS-calibrated predictive intervals; clipped visually at original axes limits only",
+  "point_estimates_unchanged": true,
+  "input_sha256": {
+    "communications medicine review_R2/fig4_calibration_200/code/plot_fig4_wis_original_style.py": "80da6de53e9540f8c7848021cf1b4c7dee78024cc258eddbe0005547da085a89",
+    "communications medicine review/fig4_rebuild/fig4_plot_original_style.py": "13dc769bd19144f934a71d2e4eaabd019d0407046ae37e28e952af89656a3b07",
+    "communications medicine review_R2/fig4_calibration_200/results/test_predictions.csv": "bf36709286b7e47ff9d0d3927f2dedd05b24403517645387dfaf4b7d2c398221",
+    "communications medicine review_R2/fig4_calibration_200/results/test_summary.csv": "29f02d79e059bac62ed7bd6e0e59f6063e2bb5997ae012c72ef55c98101257bc",
+    "communications medicine review_R2/fig4_calibration_200/results/calibration_freeze.json": "b7691a23d891fd5a679d0a5d7ac8e350f82f6cd6eec1f4cf26fb259aafa88310",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-1.5.json": "3b1b83cd058aa0b97cb0505034fe2a2b21a61b9d3948d434a7da0890357ef66d",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-1.5.pt": "59f300437df980d6154992b961880e2b667b25cc969d8317453ba4ec43f17f6a",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-2.5.json": "3c85600c503049de947e2ad96336d53437b10d6375e986429c7c9aabbb2a9258",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-2.5.pt": "07445884b05c5d04fa38f16e2d4cc59b1246eb1f45b9aa870ee9109729ff2832",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-5.5.json": "7f9e914dd36bb7254d6b1808047dbc84fd4f8ff4ab9e6a01449e05635afb15cb",
+    "communications medicine review_R2/fig4_calibration_200/results/calibrators/wis_R0-5.5.pt": "f020b6029499d23918f66135492de651b2a0af91c9bc4a1b80af6c4d50528049"
+  },
+  "checks": [
+    {
+      "R0": 1.5,
+      "n": 4200,
+      "n_per_r": 200,
+      "coverage95": 0.9595238095238096,
+      "n_displayed": 1260,
+      "n_displayed_per_r": 60,
+      "displayed_intervals_below_plot_limit": 15,
+      "displayed_intervals_above_plot_limit": 3
+    },
+    {
+      "R0": 2.5,
+      "n": 4200,
+      "n_per_r": 200,
+      "coverage95": 0.9597619047619048,
+      "n_displayed": 1260,
+      "n_displayed_per_r": 60,
+      "displayed_intervals_below_plot_limit": 7,
+      "displayed_intervals_above_plot_limit": 6
+    },
+    {
+      "R0": 5.5,
+      "n": 4200,
+      "n_per_r": 200,
+      "coverage95": 0.9702380952380952,
+      "n_displayed": 1260,
+      "n_displayed_per_r": 60,
+      "displayed_intervals_below_plot_limit": 1,
+      "displayed_intervals_above_plot_limit": 0
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/fig4_wis120_test200_display60_original_style.png",
+      "sha256": "4ecc00616c74e1e5fee6a2c00540cab6d165cd7481c19ab30d2e52cc47e2fe29"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_original_style.pdf",
+      "sha256": "89c10850a656c7f453fd58a41b1d3e82b10433a95c29f2ac121fa9090b107419"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_R0-1.5_panel.png",
+      "sha256": "9be3bd7e30852af875f8cc17cb876602e700289e9520d2eeb0abab3b780df7f5"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_R0-1.5_panel.pdf",
+      "sha256": "cadff7c8ad53631ddd1cea1296176fbe8076c0a4b8327da0fbbff5570fa0e019"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_R0-2.5_panel.png",
+      "sha256": "edad78a545150af280e66e5e1f4d6ce023c25afafaf1b31cd94a458c286bc542"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_R0-2.5_panel.pdf",
+      "sha256": "e0fd4a265b08725668d3db0333b3003bcdcc4540d8cee46ac21b5b9c8cc264ca"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_R0-5.5_panel.png",
+      "sha256": "83ba6e5c42355c8813988425444db5e149d3ee61eaf61b679b29037fde0e76d9"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_R0-5.5_panel.pdf",
+      "sha256": "057a570548f3568a856f68ad6201c1822ccd8f930308c52fc237e4a4726b9cad"
+    },
+    {
+      "path": "results/fig4_wis120_test200_display60_original_style_selection.csv",
+      "sha256": "4edbcfe50e69fb427c15c5e2948269a20da4cd0d6a849f54e15de437a77605dd"
+    }
+  ]
+}

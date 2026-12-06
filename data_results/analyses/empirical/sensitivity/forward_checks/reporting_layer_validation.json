@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "exact_count_summary_match": true,
+      "job": 12626480,
+      "official_reporting_layer_cases": 570186,
+      "official_reporting_layer_counties": 2383
+    },
+    {
+      "exact_count_summary_match": true,
+      "job": 12806937,
+      "official_reporting_layer_cases": 293729,
+      "official_reporting_layer_counties": 2313
+    }
+  ],
+  "passed": true
+}

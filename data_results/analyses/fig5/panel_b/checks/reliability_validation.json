@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "n_encoder_panels": 7,
+  "pooled_panel": true,
+  "n_calibration_outbreaks": 17640,
+  "frozen_calibrators_unchanged": true,
+  "nominal_levels": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "coverage_monotonic": true,
+  "files": {
+    "code/plot_reliability.py": "970d4bc06cb6d72e5e93c38828d50aa2cd7d8907a98a68b426f878ee9a4b3c64",
+    "results/fig5b_calibration_reliability.png": "c470987cbb626a3b3052fb113c546fb3542997173149f782342ffba59f22f295",
+    "results/fig5b_calibration_reliability.pdf": "a803634d26d707ea6850661f7a528557bae6a6b7be06d00fb27acf8f67e32217",
+    "results/coverage_by_nominal_level.csv": "a6ae33b36b7cc256e4ee1cf515ce765a59286e928158625156a6418521ccb474"
+  }
+}

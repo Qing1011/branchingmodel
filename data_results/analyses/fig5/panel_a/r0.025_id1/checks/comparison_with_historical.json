@@ -1,0 +1,11 @@
+{
+  "reference": {
+    "checkpoint": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_a(cluster)/det_r-0.025.pt",
+    "checkpoint_sha256": "475a84e6d2b4bca6b376f7882ecc7543251c23298ec0197145985c4124ef910b",
+    "csv": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review/fig5a_clean_build/results_cluster_final/fig5a_r0.025_1.csv",
+    "median": 0.03363
+  },
+  "new_median": 0.03738320615089994,
+  "relative_median_difference_percent": 11.160291855188653,
+  "interpretation": "Saved simulations reused unchanged; grid restricted to 21 values and validation to 30 per value; new encoder selection and WIS refit."
+}

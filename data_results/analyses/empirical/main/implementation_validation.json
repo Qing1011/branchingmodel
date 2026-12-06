@@ -1,0 +1,7 @@
+{
+  "unit_tests_passed": 11,
+  "seconds": 14.391,
+  "command": "python -m unittest discover -s realworld_wis/code -p test_joint_wis.py",
+  "historical_replay_outbreaks": 3,
+  "includes_bfloat16_cli_change": true
+}

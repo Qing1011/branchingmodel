@@ -1,0 +1,23 @@
+{
+  "true_r": 0.025,
+  "target_realisation_id": 1,
+  "median": 0.03738320615089994,
+  "wis_calibrated_lo95": 0.02368389923477869,
+  "wis_calibrated_hi95": 0.05900650430350227,
+  "calibrated_log_r_sd": 0.23287474345729783,
+  "raw_lo95": 0.017746699817390278,
+  "raw_hi95": 0.07874726661862202,
+  "target_truth_in_interval95": true,
+  "chosen_calibrator": "adaptive_8_tanh",
+  "n_fit_per_r": 240,
+  "n_selection_per_r": 30,
+  "n_calibration_per_r": 120,
+  "n_calibration": 2520,
+  "cv_mean_wis_log_r": 0.1856470555048742,
+  "cv_coverage95": 0.9563492063492064,
+  "raw_calibration_sample_wis": 0.19806123741680098,
+  "median_unchanged": true,
+  "encoder_and_blr_frozen": true,
+  "independent_test_results": false,
+  "interpretation": "CV scores select the calibration model and epoch; they are not independent test performance."
+}

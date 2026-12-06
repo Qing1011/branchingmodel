@@ -1,0 +1,12 @@
+{
+  "n_outbreaks": 18200,
+  "n_new_perturbation_outbreaks": 16800,
+  "n_reused_baseline_outbreaks": 1400,
+  "n_conditions": 91,
+  "reps_per_condition": 200,
+  "baseline_predictions_identical": true,
+  "all_values_finite": true,
+  "perturbation_seeds_unique": true,
+  "previous_experiment_seed_overlap": 0,
+  "frozen_checkpoints_unchanged": true
+}

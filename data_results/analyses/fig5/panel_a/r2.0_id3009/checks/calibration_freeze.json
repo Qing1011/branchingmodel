@@ -1,0 +1,9 @@
+{
+  "files": {
+    "calibration120/models/wis_scale.pt": "7c8c9e94accc78bd8310884f9bbca7aa25a63a761d1bdb613eb8edc3ee43212b",
+    "calibration120/models/wis_scale.json": "93fba5ada7e034352b33e4acfedd72ebcc8874775e40878c77179051d50610da",
+    "calibration120/results/features_and_predictions.npz": "874d7be0a9318ac975ca0c02229604dca0b5b1a9240835a0ce04b1d043336e13",
+    "calibration120/results/generation_manifest.json": "b7503790408c764dab44f8ba73f83dca8bc850962d1975dea0b77cd7cec8d0c4"
+  },
+  "target_not_used": true
+}

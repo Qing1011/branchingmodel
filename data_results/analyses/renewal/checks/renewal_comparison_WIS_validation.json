@@ -1,0 +1,174 @@
+{
+  "source": "communications medicine review_R2/renewal_benchmark_wis_20261204/results/compare_boxplot_wis.csv",
+  "source_sha256": "54fc6e7dc2599c6a7dd4336c242d801fcb1b196fd65fbe83787e0900c4e1c09b",
+  "gnn_uncertainty": "BLL-GNN (WIS)",
+  "n_test": 400,
+  "n_per_r": 50,
+  "displayed_r": [
+    0.025,
+    0.06,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "omitted_r": 0.286,
+  "omission_reason": "Original layout omits the near-duplicate 0.286 category",
+  "point_estimates_unchanged": true,
+  "comparator_intervals_unchanged": true,
+  "calibration_outbreaks_used_in_this_plot": "See WIS fit provenance",
+  "plotted_coverage": [
+    {
+      "method": "gnn",
+      "true_r": 0.025,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.06,
+      "n": 50,
+      "n_covered": 49,
+      "coverage95": 0.98
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.1,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.3,
+      "n": 50,
+      "n_covered": 49,
+      "coverage95": 0.98
+    },
+    {
+      "method": "gnn",
+      "true_r": 0.6,
+      "n": 50,
+      "n_covered": 49,
+      "coverage95": 0.98
+    },
+    {
+      "method": "gnn",
+      "true_r": 1.0,
+      "n": 50,
+      "n_covered": 48,
+      "coverage95": 0.96
+    },
+    {
+      "method": "gnn",
+      "true_r": 2.0,
+      "n": 50,
+      "n_covered": 46,
+      "coverage95": 0.92
+    },
+    {
+      "method": "national",
+      "true_r": 0.025,
+      "n": 50,
+      "n_covered": 38,
+      "coverage95": 0.76
+    },
+    {
+      "method": "national",
+      "true_r": 0.06,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "national",
+      "true_r": 0.1,
+      "n": 50,
+      "n_covered": 43,
+      "coverage95": 0.86
+    },
+    {
+      "method": "national",
+      "true_r": 0.3,
+      "n": 50,
+      "n_covered": 42,
+      "coverage95": 0.84
+    },
+    {
+      "method": "national",
+      "true_r": 0.6,
+      "n": 50,
+      "n_covered": 41,
+      "coverage95": 0.82
+    },
+    {
+      "method": "national",
+      "true_r": 1.0,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "national",
+      "true_r": 2.0,
+      "n": 50,
+      "n_covered": 43,
+      "coverage95": 0.86
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.025,
+      "n": 50,
+      "n_covered": 35,
+      "coverage95": 0.7
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.06,
+      "n": 50,
+      "n_covered": 44,
+      "coverage95": 0.88
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.1,
+      "n": 50,
+      "n_covered": 45,
+      "coverage95": 0.9
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.3,
+      "n": 50,
+      "n_covered": 38,
+      "coverage95": 0.76
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 0.6,
+      "n": 50,
+      "n_covered": 38,
+      "coverage95": 0.76
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 1.0,
+      "n": 50,
+      "n_covered": 37,
+      "coverage95": 0.74
+    },
+    {
+      "method": "outbreak-cities",
+      "true_r": 2.0,
+      "n": 50,
+      "n_covered": 23,
+      "coverage95": 0.46
+    }
+  ],
+  "outputs": {
+    "png": "e7ad5fb08e37f89b4a3c8756f7a999dbd87038ab684aa70ffa5ebacf8accca40",
+    "pdf": "453532d7faa9e8ab3190e7a8d54b379e660f3d3f8ef2be1e32064ea75282367b"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "original_cluster_job": 12570262,
+  "source_model": "manuscript headline, symmetric wide prior",
+  "sources": {
+    "checkpoint": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/checkpoints/empirical/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "sha256": "5ac98cc12f951f23f73836e866f1ffb8cf3060ee237d311d0453171dc8a7000b"
+    },
+    "feature_code": {
+      "eval_jhu": "8625cd4ddadd44966cd38c57b8b20c889ccce9df2b1ef5dfb4e3aff22af7f232",
+      "gnn_tv_det": "d4cdf47ccba18fd918180755f4ab3683412a7c492ce738d743bd82fa31c07ad3",
+      "obs_layer": "6d5e431f4681961c20adab6ebc27840a2c68d23fb95e557457acc35cceaffdc9",
+      "wis_workflow": "d8aa892c5cbd2df21e9369d6e75ae665152258d7951491b3ecc2da903ff7d4e9"
+    },
+    "mobility": {
+      "path": "/Volumes/T7/Branching_data/real_simulation/mobility_rebuild/A_t_rebuilt_2020-02-23_56d.pt",
+      "sha256": "7a85f67fd919d6a02d1d06689ee88b5d5f35e9aefe92d4e13ac234dd83677be7"
+    },
+    "training": {
+      "path": "/Volumes/T7/Branching_data/real_simulation/two_phase_sim/sim_out_seedc_x2348_m10_tau0_r20/simulation_real_jhu56_train.pt",
+      "sha256": "5af6da170b6e2e36678196d269cad374e3bb1d513d3c01173e5771d5d2e95ac8"
+    }
+  },
+  "precision": {
+    "amp": true,
+    "device": "mps",
+    "numpy_version": "2.2.6",
+    "torch_threads": 4,
+    "torch_version": "2.10.0"
+  },
+  "predictor_id": "2a1e7dca1519bb1e68963dbb12f42aa100700d86d9774fc8502244be78a9c4de",
+  "simulator_replay": {
+    "all_equal": true,
+    "checkpoint_sha256": "5ac98cc12f951f23f73836e866f1ffb8cf3060ee237d311d0453171dc8a7000b",
+    "checks": [
+      {
+        "equal": true,
+        "index": 0,
+        "max_absolute_difference": 0.0,
+        "seconds": 3.162560542114079,
+        "seed": 1000,
+        "total_infections": 10433304.0
+      },
+      {
+        "equal": true,
+        "index": 1,
+        "max_absolute_difference": 0.0,
+        "seconds": 2.7287305830977857,
+        "seed": 1001,
+        "total_infections": 9230084.0
+      },
+      {
+        "equal": true,
+        "index": 6299,
+        "max_absolute_difference": 0.0,
+        "seconds": 3.1287672920152545,
+        "seed": 7299,
+        "total_infections": 10983861.0
+      }
+    ],
+    "historical_config_sha256": "11fcaff8d02f3358593fec72f115922b6ea17b73769e0141fbbb717cfcaad1fe",
+    "original_es0": 1000,
+    "original_r_seed": 7,
+    "simulator_sha256": "ebf1db6e4abeb8ebca4d4e0a5bf5289a7bd8a16b603b986dbebc4e6fc556efd7"
+  },
+  "manuscript_predictor_check": {
+    "baseline_source": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/results/empirical/headline.json",
+      "sha256": "7d321b71d9f8bdc5f7b7ce346d8ca8348f6febea24b3132bef8b1c34d787aece"
+    },
+    "criterion": "Both medians within 5% of original CUDA/bfloat16 results; no target-based parameter adjustment",
+    "head_sha256": "2edb511c7447a0cb521971e23dd4bca936a00cee0b71651d85badcf3a0e348d7",
+    "manuscript_checkpoint": {
+      "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/branchingmodel-baseline/checkpoints/empirical/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "sha256": "5ac98cc12f951f23f73836e866f1ffb8cf3060ee237d311d0453171dc8a7000b"
+    },
+    "note": "This is a local reconstruction of the original Bayesian head, not bitwise reproduction of archived CUDA predictions. WIS will preserve this frozen predictor exactly.",
+    "original_cluster_job": 12570262,
+    "original_medians": [
+      0.0513797862346943,
+      2.797138233573902
+    ],
+    "original_precision": {
+      "T_window": 56,
+      "amp": true,
+      "ckpt": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/models/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "device": "cuda",
+      "host": "ins089",
+      "tau": 21
+    },
+    "original_ratio": 54.44044124272999,
+    "passed": true,
+    "predictor_id": "2a1e7dca1519bb1e68963dbb12f42aa100700d86d9774fc8502244be78a9c4de",
+    "real_input": {
+      "alpha": 0.12,
+      "cases": 741484.0,
+      "counties": 2730,
+      "normalization": "scalar",
+      "window_start": "2020-02-23"
+    },
+    "reconstructed_medians": [
+      0.05138733572428785,
+      2.7950524953743607
+    ],
+    "reconstructed_precision": {
+      "amp": true,
+      "device": "mps",
+      "numpy_version": "2.2.6",
+      "torch_threads": 4,
+      "torch_version": "2.10.0"
+    },
+    "reconstructed_ratio": 54.39185464626646,
+    "relative_difference": [
+      0.00014693501368534534,
+      -0.000745668617484152
+    ]
+  },
+  "new_allocation": {
+    "calibration": 2000,
+    "independent_test": 2000
+  },
+  "status": "manuscript_calibration_independent_test_and_real_inference_completed"
+}

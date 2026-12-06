@@ -1,0 +1,1568 @@
+{
+  "n_checks": 309,
+  "checks": [
+    {
+      "check": "no unexpected frozen payload files",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "sha256 .gitattributes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 .gitignore",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 LICENSE.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/build_pt.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/check_two_phase_head.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/eval_jhu.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/eval_two_phase.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/gen_dataset.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/gen_dataset_jhu.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/gnn_tv_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/impmodel.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/obs_layer.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/r_prior.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/sim_lib.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/splits.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/empirical/train_jhu.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig4/fig4_data.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig4/fig4_laplace.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig4/fig4_plot.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig4/fig4_plot_original_style.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig4/fig4_train.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/build_cache_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/fig5b_loader.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/grid_gen_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/plot_fig5b_vs_5a.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/posthoc_laplace_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/prep_binom_targets.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/binomial_reporting/train_det_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/no_reporting/dataio.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/no_reporting/eval_model.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/no_reporting/gnn_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/no_reporting/plot_fig5a_final.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/no_reporting/posthoc_laplace.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/fig5/no_reporting/train_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/generation_interval/gi_model.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/generation_interval/gi_plot.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/generation_interval/make_gi_panel_a.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/fig02_spatial_patterns.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/fig03_maps.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/fig03_trajectories.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/make_time_varying_rt.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/sfig02_poisson_mixture.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/sfig04_reporting.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/sfig04_rt_inference.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/legacy_spatial/table_s2_extinction.ipynb",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/gen_dataset.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/gnn_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/graphs_metapop.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/merge_compare.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/metapop_sim.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/posthoc_laplace.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/renewal_nb.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/renewal_shard.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/train_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/renewal_benchmark/viz_compare_from_csv.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/fast_sim.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/perturb.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/plot_mig_disclosure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/plot_sa_coverage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/plot_sa_main.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/sa_eval.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/sa_model.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 analysis/sensitivity/sa_run.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/empirical/det_tv_jhu56_seedc_x2348_m10_tau0_a006_0125_ixreport_r20.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig4/det_R0-1.5.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig4/det_R0-2.5.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig4/det_R0-5.5.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-0.025.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-0.06.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-0.1.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-0.3.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-0.6.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-1.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5a/det_r-2.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-0.025.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-0.06.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-0.1.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-0.3.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-0.6.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-1.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 checkpoints/fig5b/det_r-2.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 configs/baseline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/GI_SenSEIR_pmf.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/JHU_SenObs_delay_kernel.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/Rt_SenGI.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/Rt_SenGI_metadata.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/W_avg.csv.zip",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-0.025_1.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-0.06_999.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-0.1_1.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-0.3_3019.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-0.6_999.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-1.0_999.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/rt/Rt_array_r-2.0_3009.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-0.025/NewInf_r-0.025_1.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-0.06/NewInf_r-0.06_999.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-0.1/NewInf_r-0.1_1.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-0.3/NewInf_r-0.3_3019.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-0.6/NewInf_r-0.6_999.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-1.0/NewInf_r-1.0_999.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5a/targets/branching_r-2.0/NewInf_r-2.0_3009.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/reporting_rates_sigmoid_local.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-0.025_es_1_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-0.06_es_999_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-0.1_es_1_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-0.3_es_3019_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-0.6_es_999_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-1.0_es_999_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/rt/Rt_array_r-2.0_es_3009_binom.csv.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-0.025/NewInf_r-0.025_1_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-0.06/NewInf_r-0.06_999_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-0.1/NewInf_r-0.1_1_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-0.3/NewInf_r-0.3_3019_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-0.6/NewInf_r-0.6_999_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-1.0/NewInf_r-1.0_999_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/fig5b/targets/branching_r-2.0/NewInf_r-2.0_3009_binom.npy.gz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/pop_new.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 data/seed_real.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 docs/baseline_decisions.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 docs/figure_code_map.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 environment.yml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/empirical_logs/2p_train_12570262.out",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/empirical_logs/2p_train_12626480.out",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/empirical_logs/2p_train_12626485.out",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/empirical_logs/2p_train_12806937.out",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/empirical_logs/2p_train_12806938.out",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/empirical_logs/2p_train_12818786.out",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/external_inputs.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/manuscript_snapshot.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/render_validation.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/runtime.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/scientific_functions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/sources.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/unavailable_artifacts.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 provenance/validation.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/empirical/headline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/empirical/headline_training_history.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/empirical/table_s3.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/empirical/table_s3_summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig4/fig4_R0-1.5.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig4/fig4_R0-1.5_head.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig4/fig4_R0-2.5.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig4/fig4_R0-2.5_head.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig4/fig4_R0-5.5.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig4/fig4_R0-5.5_head.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r0.025_1.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r0.06_999.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r0.1_1.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r0.3_3019.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r0.6_999.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r1.0_999.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5a_r2.0_3009.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r0.025_1.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r0.06_999.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r0.1_1.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r0.3_3019.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r0.6_999.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r1.0_999.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/fig5b_r2.0_3009.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-0.025.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-0.06.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-0.1.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-0.3.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-0.6.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-1.0.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/fig5/tobe_r-2.0.npz",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/generation_interval/implied_gi_stats.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/renewal_benchmark/compare_boxplot.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/renewal_benchmark/gnn_test_predictions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/sensitivity/results_final.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 results/sensitivity/sa_metrics.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 src/branching_model/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 src/branching_model/branching_R0.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 src/branching_model/branching_Rx_seeds.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 src/branching_model/branching_v_tx.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 src/branching_model/mobility_matrix_extraction.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 src/branching_model/negative_binomial.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 tools/reproduce_figures.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 tools/summarize_empirical.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "sha256 tools/verify_baseline.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/build_pt.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/check_two_phase_head.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/eval_jhu.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/eval_two_phase.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/gen_dataset.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/gen_dataset_jhu.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/gnn_tv_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/impmodel.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/obs_layer.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/r_prior.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/sim_lib.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/splits.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/empirical/train_jhu.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig4/fig4_data.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig4/fig4_laplace.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig4/fig4_plot.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig4/fig4_plot_original_style.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig4/fig4_train.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/build_cache_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/fig5b_loader.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/grid_gen_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/plot_fig5b_vs_5a.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/posthoc_laplace_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/prep_binom_targets.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/binomial_reporting/train_det_binom.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/no_reporting/dataio.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/no_reporting/eval_model.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/no_reporting/gnn_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/no_reporting/plot_fig5a_final.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/no_reporting/posthoc_laplace.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/fig5/no_reporting/train_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/generation_interval/gi_model.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/generation_interval/gi_plot.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/generation_interval/make_gi_panel_a.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/gen_dataset.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/gnn_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/graphs_metapop.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/merge_compare.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/metapop_sim.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/posthoc_laplace.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/renewal_nb.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/renewal_shard.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/train_det.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/renewal_benchmark/viz_compare_from_csv.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/fast_sim.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/perturb.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/plot_mig_disclosure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/plot_sa_coverage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/plot_sa_main.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/sa_eval.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/sa_model.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source analysis/sensitivity/sa_run.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source src/branching_model/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source src/branching_model/branching_R0.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source src/branching_model/branching_Rx_seeds.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source src/branching_model/branching_v_tx.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source src/branching_model/mobility_matrix_extraction.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temperature-only source src/branching_model/negative_binomial.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/eval_jhu.py::predict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/eval_jhu.py::evidence_blr",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/eval_jhu.py::contrast",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/eval_jhu.py::predict_multi",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/eval_jhu.py::prob_greater",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/eval_jhu.py::evidence_blr_multi",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/gnn_tv_det.py::TVGNNDet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/impmodel.py::simulate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/empirical/sim_lib.py::simulate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/fig5/binomial_reporting/posthoc_laplace_binom.py::evidence_blr",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/fig5/no_reporting/gnn_det.py::GNNDet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/fig5/no_reporting/posthoc_laplace.py::evidence_blr",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/fig5/no_reporting/posthoc_laplace.py::predict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/renewal_benchmark/gnn_det.py::GNNDet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/renewal_benchmark/metapop_sim.py::simulate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/renewal_benchmark/posthoc_laplace.py::evidence_blr",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/renewal_benchmark/posthoc_laplace.py::predict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/fast_sim.py::simulate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/perturb.py::perturb_migration_struct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/perturb.py::perturb_seed_size",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/perturb.py::perturb_migration_rate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/perturb.py::perturb_seed_split",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/sa_model.py::_predict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/sa_model.py::evidence_blr",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function analysis/sensitivity/sa_model.py::Head",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function src/branching_model/branching_v_tx.py::superspreading_T_Loc_mobility_varrying",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unchanged scientific function src/branching_model/branching_v_tx.py::superspreading_T_Loc_varrying",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 1.5 60 held-out per r",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 1.5 archived head",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 1.5 interval containment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 2.5 60 held-out per r",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 2.5 archived head",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 2.5 interval containment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 5.5 60 held-out per r",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 5.5 archived head",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig4 5.5 interval containment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 0.025",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 0.06",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 0.6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 1.0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Fig5a raw median 2.0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "S5 original 91 conditions x 200",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "S5 interval containment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Table S3 reproduced from six logs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Table S3 four ratio intervals exclude one",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Table S3 minimum probability",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Empirical headline wide prior",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Empirical headline matches cluster stdout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig4/det_R0-1.5.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig4/det_R0-2.5.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig4/det_R0-5.5.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-0.025.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-0.06.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-0.1.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-0.3.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-0.6.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-1.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5a/det_r-2.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-0.025.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-0.06.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-0.1.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-0.3.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-0.6.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-1.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible frozen encoder checkpoints/fig5b/det_r-2.0.pt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "compatible empirical headline checkpoint",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "fig4": {
+    "1.5": {
+      "n": 1260,
+      "coverage": 0.9349206349206349
+    },
+    "2.5": {
+      "n": 1260,
+      "coverage": 0.9428571428571428
+    },
+    "5.5": {
+      "n": 1260,
+      "coverage": 0.9468253968253968
+    }
+  },
+  "external_inputs_rehashed": false,
+  "checkpoints_loaded": true,
+  "calibration": "original temperature calibration",
+  "full_training_rerun": false
+}

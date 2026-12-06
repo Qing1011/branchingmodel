@@ -1,0 +1,16 @@
+{
+  "shape": [
+    6600,
+    3142,
+    49
+  ],
+  "source_cache_unchanged": true,
+  "used_fitting_rows": 5040,
+  "used_validation_rows": 630,
+  "excluded_rows": 930,
+  "files": {
+    "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r2.0_id3009_rmin0.01_pat30_20261130/data/features_log1p.npy": "bf335423587f4013078ced48da95114e735a6b8a85f992c7dee0c471168a0647",
+    "data/labels_and_roles.npz": "7988655540ad259d00936fc34f6342431571d15dab7fb3bc5d7e0fb97848a655",
+    "data/selected_rows.npz": "b20a1a63d7287093ad3c8616547a7647e8d1d0bac05ddd5b7a418a356db45a90"
+  }
+}

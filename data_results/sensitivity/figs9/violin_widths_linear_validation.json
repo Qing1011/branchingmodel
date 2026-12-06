@@ -1,0 +1,56 @@
+{
+  "source": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/outputs/wis_perturbation_repeat/results_all.csv",
+    "sha256": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221"
+  },
+  "source_sha256_verified": true,
+  "individual_width_export": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/figS5_calibration_20261201/interval_widths_WIS_all_outbreaks.csv",
+    "sha256": "de143f11645a4593fb4bde3b748bbbe4e89627d69b24283b92349756814167f9"
+  },
+  "method": "wis_adaptive",
+  "unique_outbreaks": 18200,
+  "unique_conditions": 91,
+  "row_true_r": [
+    0.025,
+    0.06,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "column_misspecification": [
+    "size",
+    "split",
+    "migrate",
+    "migstruct"
+  ],
+  "sigma_values": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "violin_count": 112,
+  "observations_per_violin": 200,
+  "displayed_widths": 22400,
+  "statistic": "Individual original-scale U95-L95, without any log transformation",
+  "y_axis": "Linear, zero-based, shared within each row; retains every observed width",
+  "kde": "Gaussian, Scott bandwidth, evaluated at 400 points between each observed minimum and maximum; no tail trimming",
+  "violin_colour": "#286bb0",
+  "violin_alpha": 0.35,
+  "point_alpha": 0.12,
+  "median_bars": true,
+  "means": false,
+  "confidence_bands": false,
+  "baseline": "Same baseline widths repeated in four columns; exported once",
+  "calibration_refitted": false,
+  "overall_title": false,
+  "all_widths_positive_and_visible": true,
+  "provenance_limit": "Same archived WIS predictions as previous figures; not regenerated with latest Fig. 5 pairings.",
+  "artifacts": {
+    "figS5_WIS_widths_violin_linear.png": "c37f83006a546e7207cbdd01b182997c2c36b7426bb34412abc9f6c7b24fc285",
+    "figS5_WIS_widths_violin_linear.pdf": "ce271e1f750f89d6d9e5c1b8d790eae2785c7303f01b2516f345eee6cdc2f396"
+  }
+}

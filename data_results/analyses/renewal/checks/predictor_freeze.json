@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "encoder_retrained": false,
+  "head_reconstructed_from_original_data": true,
+  "head_fit_n": 5040,
+  "original_temperature_calibration_n": 1260,
+  "reconstructed_temperature": 1.0902511763256557,
+  "logged_temperature": 1.09,
+  "max_relative_error_vs_archived_csv": {
+    "median": 2.4136829319577127e-05,
+    "lower95": 3.9562201018786894e-05,
+    "upper95": 2.4795869574261758e-05
+  },
+  "verification_tolerance_relative": 0.001,
+  "all_400_temperature_coverage_indicators_match": true,
+  "precision_note": "Head reconstructed on CPU from the recovered original encoder and original outbreaks; archived results were CUDA and rounded to six decimals.",
+  "original_temperature_data_used_for_WIS": false,
+  "files": {
+    "models/model_B_det.pt": "b097f102231ed3213cf719c3315d4ae0c27e0836a873cc8b5accc1942630bbc6",
+    "models/blr_head.npz": "865932de69e18876144c6835e4087fe77c221d78691c71ed03c9cd6dcbabc211",
+    "data/frozen_features.npz": "006f976bd4f2329a81957b5cac2c7661ad64d7572078730a255a6224a9df56e4",
+    "data/frozen_predictions.npz": "7ef65f767f0526593906848f5abccc64e01fcb1fb74e769f0f4d9017cc5dc544"
+  }
+}

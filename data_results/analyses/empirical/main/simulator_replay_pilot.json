@@ -1,0 +1,34 @@
+{
+  "all_equal": true,
+  "checkpoint_sha256": "5ac98cc12f951f23f73836e866f1ffb8cf3060ee237d311d0453171dc8a7000b",
+  "checks": [
+    {
+      "equal": true,
+      "index": 0,
+      "max_absolute_difference": 0.0,
+      "seconds": 3.162560542114079,
+      "seed": 1000,
+      "total_infections": 10433304.0
+    },
+    {
+      "equal": true,
+      "index": 1,
+      "max_absolute_difference": 0.0,
+      "seconds": 2.7287305830977857,
+      "seed": 1001,
+      "total_infections": 9230084.0
+    },
+    {
+      "equal": true,
+      "index": 6299,
+      "max_absolute_difference": 0.0,
+      "seconds": 3.1287672920152545,
+      "seed": 7299,
+      "total_infections": 10983861.0
+    }
+  ],
+  "historical_config_sha256": "11fcaff8d02f3358593fec72f115922b6ea17b73769e0141fbbb717cfcaad1fe",
+  "original_es0": 1000,
+  "original_r_seed": 7,
+  "simulator_sha256": "ebf1db6e4abeb8ebca4d4e0a5bf5289a7bd8a16b603b986dbebc4e6fc556efd7"
+}

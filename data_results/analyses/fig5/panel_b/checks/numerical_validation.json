@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "n_encoders": 7,
+  "n_target_predictions": 7,
+  "n_calibration_outbreaks": 17640,
+  "outbreaks_per_grid_r": 120,
+  "source_hashes_unchanged": true,
+  "median_and_epistemic_variance_fixed": true,
+  "all_intervals_finite_positive_ordered": true,
+  "independent_test_outbreaks": 0,
+  "validation_scope": "Internal CV used for scale selection. Selected-candidate OOF results are not nested or independent test estimates."
+}

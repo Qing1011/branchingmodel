@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "visual_QA_passed": true,
+  "selected_CV_diagnostics_only": true,
+  "plots_checked": [
+    "pooled overview",
+    "all 21 r panels for r=0.025 encoder",
+    "all 21 r panels for r=2 encoder"
+  ],
+  "all_labels_readable": true,
+  "no_clipping": true,
+  "coverage_and_fold_scores_replayed": true,
+  "artifacts": {
+    "wis_oof_calibration_by_r_r2.0_id3009.pdf": "072d0d022bee80113822c5033d312c2e6fd99d5bb961cd3ce17bccf91fe03d47",
+    "wis_oof_calibration_by_r_r2.0_id3009.png": "7e90bf3dbb23fa6fdd603724e6103a74191e28108613a5b6a01f93d012057218",
+    "source_provenance.json": "9732341f122676e98f788664e89c41a9f41581447c2740e2a22083a4fd5df9ef",
+    "README.md": "60acfd4735a8e9d3fd15398e9ebcb2014d9af25db1491396a089f7fa496d9718",
+    "coverage_curves.csv": "c1c983405a9defe02b810256eb3a3180d29ab9af7fc9224b2ac828fe72ce8049",
+    "wis_oof_calibration_by_r_r0.025_id1.png": "8a98159314029d17b0e27df4e8d3c649e2cf7c7fd838602686a7f5b0eea39347",
+    "wis_oof_calibration_overview.png": "222809273d397b26c7467c1dc1cc27fe6432221841ba0f6f11ba4f287fc084ff",
+    "wis_oof_calibration_by_r_r0.025_id1.pdf": "49701f12ad2c4bdd3c2a758188b5515e86f57ac4b887906a7ac31f9a8abfc354",
+    "wis_oof_calibration_overview.pdf": "f5454867df8fd463b95c74e41fcf35637e1db1b30e560f02fc7321df47e6f5cc",
+    "qa/wis_oof_calibration_by_r_r2.0_id3009.png": "b2eecad8b34fe953975cb44c1409d3f2dd742ddaa9f99cd2cda225224408c8e1",
+    "qa/wis_oof_calibration_by_r_r0.025_id1.png": "84755a96af03001a48256a0c9230ad31b93c20ac9b709dbdf7b1c17ba3b6d556",
+    "qa/wis_oof_calibration_overview.png": "fbe9a1ba6aaf466c85781a7db79328919ebf811bfb17caf39c6471c6c86dc494"
+  }
+}

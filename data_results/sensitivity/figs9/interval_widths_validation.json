@@ -1,0 +1,24 @@
+{
+  "source": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/outputs/wis_perturbation_repeat/results_all.csv",
+    "sha256": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221"
+  },
+  "source_sha256_verified": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221",
+  "dataset": "frozen_wis_repeat",
+  "method": "wis_adaptive",
+  "predictions": 18200,
+  "unique_conditions": 91,
+  "outbreaks_per_condition": 200,
+  "plotted_statistic": "median log10(U95/L95)",
+  "uncertainty_bars_or_bands": false,
+  "overall_title": false,
+  "calibration_refitted": false,
+  "baseline_display": "Reused in all four panels; counted once in CSV",
+  "provenance_limit": "Same archived adaptive-WIS predictions as figS5_calibration_WIS_by_r; not the latest revised Fig. 5 model/calibrator pairings.",
+  "verification": "All 91 coverage and mean absolute width values match the existing calibration report; log-spans independently reconstructed from interval endpoints.",
+  "artifacts": {
+    "interval_widths_WIS_by_condition.csv": "8a99a7ea2046b471f44f9e0fa80c57245f0c961a4f7323dd1467c6b7f31e8d4f",
+    "figS5_interval_widths_WIS.png": "f7f6a012ba83e0ffc46df343c3c8612b9fb91d4b9d3c963a27686c492d536616",
+    "figS5_interval_widths_WIS.pdf": "88905f2cc2b66d7863e320da3915b8aec0dd9bbc30951ec4ad03ddbcda12247a"
+  }
+}

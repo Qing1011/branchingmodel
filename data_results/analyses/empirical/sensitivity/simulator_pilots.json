@@ -1,0 +1,198 @@
+{
+  "all_equal": true,
+  "groups": [
+    {
+      "all_equal": true,
+      "checks": [
+        {
+          "equal": true,
+          "group": "x2271",
+          "index": 0,
+          "maximum_absolute_error": 0.0
+        },
+        {
+          "equal": true,
+          "group": "x2271",
+          "index": 1,
+          "maximum_absolute_error": 0.0
+        },
+        {
+          "equal": true,
+          "group": "x2271",
+          "index": 6299,
+          "maximum_absolute_error": 0.0
+        }
+      ],
+      "config": {
+        "dgp_contract": {
+          "dispersion_timing": "parent_cohort_day_v1",
+          "mobility_timing": "child_infection_day_v1",
+          "rt_timing": "instantaneous_child_infection_day_v1"
+        },
+        "fixed_nuisance": {
+          "B": 14,
+          "M": 0,
+          "S": 0.0,
+          "alpha": 0.12,
+          "g": 0.175,
+          "kappa": 1.0,
+          "post_kappa": 1.0,
+          "seed_s": 0.0
+        },
+        "gi_pmf_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/GI_SenSEIR_pmf.csv",
+        "half_life": 13.5,
+        "mobility_tau": 0,
+        "post_import_scale": 1.0,
+        "randomise": false,
+        "rt_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/Rt_SenGI.csv",
+        "seedc_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/jhu_first_threshold2_start_2020-01-23/Seedc_JHU_SenStyle_2020.npy",
+        "seedc_scale": 0.2271,
+        "seedc_start": "2020-01-13",
+        "seedc_stochastic": true,
+        "source_mode": "none",
+        "t_window": 56,
+        "tau_imp": 21,
+        "tau_r": 21,
+        "two_phase": true,
+        "window_tag": "jhu56"
+      },
+      "group": "x2271",
+      "narrow_prior_replay": true,
+      "simulator_sha256": "ebf1db6e4abeb8ebca4d4e0a5bf5289a7bd8a16b603b986dbebc4e6fc556efd7",
+      "source_config": {
+        "path": "/Volumes/T7/Branching_data/real_simulation/two_phase_sim/sim_out_seedc_x0227_m10_tau0/jhu56_train/dgp_config.json",
+        "sha256": "1b214e1ec12c13b2d18b1735643c46663399d7745744a272b1d8737947006601"
+      },
+      "wide_prior_replay_available": false
+    },
+    {
+      "all_equal": true,
+      "checks": [
+        {
+          "equal": true,
+          "group": "x2384",
+          "index": 0,
+          "maximum_absolute_error": 0.0
+        },
+        {
+          "equal": true,
+          "group": "x2384",
+          "index": 1,
+          "maximum_absolute_error": 0.0
+        },
+        {
+          "equal": true,
+          "group": "x2384",
+          "index": 6299,
+          "maximum_absolute_error": 0.0
+        }
+      ],
+      "config": {
+        "dgp_contract": {
+          "dispersion_timing": "parent_cohort_day_v1",
+          "mobility_timing": "child_infection_day_v1",
+          "rt_timing": "instantaneous_child_infection_day_v1"
+        },
+        "fixed_nuisance": {
+          "B": 14,
+          "M": 0,
+          "S": 0.0,
+          "alpha": 0.12,
+          "g": 0.175,
+          "kappa": 1.0,
+          "post_kappa": 1.0,
+          "seed_s": 0.0
+        },
+        "gi_pmf_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/GI_SenSEIR_pmf.csv",
+        "half_life": 13.5,
+        "mobility_tau": 0,
+        "post_import_scale": 1.0,
+        "randomise": false,
+        "rt_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/Rt_SenGI.csv",
+        "seedc_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/jhu_first_threshold2_start_2020-01-23/Seedc_JHU_SenStyle_2020.npy",
+        "seedc_scale": 0.2384,
+        "seedc_start": "2020-01-13",
+        "seedc_stochastic": true,
+        "source_mode": "none",
+        "t_window": 56,
+        "tau_imp": 21,
+        "tau_r": 21,
+        "two_phase": true,
+        "window_tag": "jhu56"
+      },
+      "group": "x2384",
+      "narrow_prior_replay": true,
+      "simulator_sha256": "ebf1db6e4abeb8ebca4d4e0a5bf5289a7bd8a16b603b986dbebc4e6fc556efd7",
+      "source_config": {
+        "path": "/Volumes/T7/Branching_data/real_simulation/two_phase_sim/sim_out_seedc_x0238_m10_tau0/jhu56_train/dgp_config.json",
+        "sha256": "f9d62d4992b5fa67bd730d8a6fe3ea8e30e737c2ffa94f150d5150f8b7d6e532"
+      },
+      "wide_prior_replay_available": false
+    },
+    {
+      "all_equal": true,
+      "checks": [
+        {
+          "equal": true,
+          "group": "x2458",
+          "index": 0,
+          "maximum_absolute_error": 0.0
+        },
+        {
+          "equal": true,
+          "group": "x2458",
+          "index": 1,
+          "maximum_absolute_error": 0.0
+        },
+        {
+          "equal": true,
+          "group": "x2458",
+          "index": 6299,
+          "maximum_absolute_error": 0.0
+        }
+      ],
+      "config": {
+        "dgp_contract": {
+          "dispersion_timing": "parent_cohort_day_v1",
+          "mobility_timing": "child_infection_day_v1",
+          "rt_timing": "instantaneous_child_infection_day_v1"
+        },
+        "fixed_nuisance": {
+          "B": 14,
+          "M": 0,
+          "S": 0.0,
+          "alpha": 0.12,
+          "g": 0.175,
+          "kappa": 1.0,
+          "post_kappa": 1.0,
+          "seed_s": 0.0
+        },
+        "gi_pmf_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/GI_SenSEIR_pmf.csv",
+        "half_life": 13.5,
+        "mobility_tau": 0,
+        "post_import_scale": 1.0,
+        "randomise": false,
+        "rt_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/Rt_SenGI.csv",
+        "seedc_file": "/insomnia001/home/qy2290/branching_Rtx/real_simulation/training_rebuild_2/inputs/jhu_first_threshold2_start_2020-01-23/Seedc_JHU_SenStyle_2020.npy",
+        "seedc_power": 1.0,
+        "seedc_scale": 0.2458,
+        "seedc_start": "2020-01-13",
+        "seedc_stochastic": true,
+        "source_mode": "none",
+        "t_window": 56,
+        "tau_imp": 21,
+        "tau_r": 21,
+        "two_phase": true,
+        "window_tag": "jhu56"
+      },
+      "group": "x2458",
+      "narrow_prior_replay": true,
+      "simulator_sha256": "ebf1db6e4abeb8ebca4d4e0a5bf5289a7bd8a16b603b986dbebc4e6fc556efd7",
+      "source_config": {
+        "path": "/Volumes/T7/Branching_data/real_simulation/two_phase_sim/sim_out_seedc_x2458_m10_tau0/jhu56_train/dgp_config.json",
+        "sha256": "9f8d38abfa09d42fd91ee498f64c0162d07441862a4ab867d4e64ff9da60782c"
+      },
+      "wide_prior_replay_available": false
+    }
+  ]
+}

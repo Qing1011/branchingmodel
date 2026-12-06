@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/outputs/wis_perturbation_repeat/results_all.csv",
+    "sha256": "6d2db8949a2e72b0b7f03cb3f05d59f36e3f1fe0a4f585275626db75a390c221"
+  },
+  "source_sha256_verified": true,
+  "method": "wis_adaptive",
+  "unique_outbreaks": 18200,
+  "unique_conditions": 91,
+  "rows_true_r": [
+    0.025,
+    0.06,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "columns_misspecification": [
+    "size",
+    "split",
+    "migrate",
+    "migstruct"
+  ],
+  "sigma_values": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "points_per_strip": 200,
+  "total_displayed_points": 22400,
+  "baseline": "The same sigma=0 outbreaks are repeated in all four columns, counted once in CSV.",
+  "statistic": "Individual upper95 minus lower95 on the original r scale",
+  "y_axis": "logarithmic; shared within each r row",
+  "horizontal_jitter_halfwidth": 0.009,
+  "point_alpha": 0.13,
+  "point_area": 13,
+  "error_bars": false,
+  "overall_title": false,
+  "summaries_plotted": false,
+  "calibration_refitted": false,
+  "checks": "Positive finite widths; independent width formula; all 91 means and medians match existing source summaries; no points clipped.",
+  "provenance_limit": "Same archived WIS predictions as the preceding calibration and median-width figures; not regenerated with the latest Fig. 5 pairings.",
+  "artifacts": {
+    "interval_widths_WIS_all_outbreaks.csv": "de143f11645a4593fb4bde3b748bbbe4e89627d69b24283b92349756814167f9",
+    "figS5_interval_widths_WIS_all_outbreaks.png": "2009a6f27bde93c2f54007e5d55f56a23eecb9f82009628dcb757cd7da3ecdd8",
+    "figS5_interval_widths_WIS_all_outbreaks.pdf": "0df1838a32c429aa2dea79096d3f478803b1bc5eff86303d60aa8c8f4b734cc8"
+  }
+}

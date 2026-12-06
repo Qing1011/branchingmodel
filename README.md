@@ -41,3 +41,7 @@ We further demonstrate that deep learning can distinguish between different leve
 We do not upload all the training/test results.We provide the codes to create the training set and to select the models and the notebook to reproduce the figures in the paper. 
 ### Movies
 We create movies to show the spatial spread of the simulated outbreaks. The data for movies should be simulated and the creation of the figures is in the notebook. The GIF figures can be found in https://figshare.com/s/7d0a438307d0a7c4f6b1.
+
+## File references in CSV tables
+
+File paths in CSV tables are relative to the repository root (the folder containing this README). For example, `data_results/encoders_calibrators/fig5/panel_a/r0.06_id999/encoder.pt` identifies the encoder inside this repository. Resolve these paths from the repository root; they do not depend on a user-specific home directory.

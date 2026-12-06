@@ -1,0 +1,11 @@
+{
+  "files": {
+    "models/det_r-0.025.pt": "f069d7fc6f65ed7e53ebadce964962113a3e7523fc2f2515e077561efc40ce7b",
+    "config.json": "9b661c35141e67fbcbf71d86c03dab09592586311e837bb7dfb76bdc82d6b604",
+    "inputs/manifest.json": "09dfc060572c864f439d08ccc47633d6a7fccbb86a9be9c8273ff975937c1360",
+    "results/generation_manifest.json": "a13a1392c52358a6266b3ff66d9dbf3fc2906ceb1d02d323f5c0061a6728b65d",
+    "data/cache_manifest.json": "2a0b3277d67c20dab7c6de137dd3dd674cf073627536e95640a9e88ac80d798e",
+    "results/training_summary.json": "437479137c4a52f3657da1c164b01711e347e78708f24ae51e75c098040d5c4d",
+    "results/validation_predictions.npz": "b910a4b02ae4f4e52057ec13ab61778485459e7f86840bb7049b7bb1bb07ce40"
+  }
+}

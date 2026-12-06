@@ -1,0 +1,133 @@
+{
+  "panel": "Fig5a",
+  "target_r": 0.025,
+  "target_id": 1,
+  "fully_observed": true,
+  "target_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/tobeinfered/branching_r-0.025/NewInf_r-0.025_1.npy.gz",
+  "archived_rt_path": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/test_nrr_output_pop/infered_Rtx/Rt_array_r-0.025_1.csv",
+  "shared_source": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_wis/data/shared_inputs.npz",
+  "grid_r": [
+    0.025,
+    0.033,
+    0.05,
+    0.067,
+    0.1,
+    0.133,
+    0.2,
+    0.286,
+    0.37,
+    0.5,
+    0.667,
+    1.0,
+    1.333,
+    2.0,
+    2.5,
+    3.333,
+    5.0,
+    7.4,
+    10.0,
+    13.333,
+    20.0
+  ],
+  "n_fit_per_r": 240,
+  "n_validation_per_r": 30,
+  "n_calibration_per_r": 120,
+  "master_seed": 20261127,
+  "seed_definition": "[20261127,5,25,1,split_id,grid_index,rank]; fit=0, selection=1, calibration=2",
+  "seed_choice": "No new simulation. Retain original grid indices 0-20 and fitting ranks0-239; select validation ranks0-29; retain separate calibration ranks0-119.",
+  "horizon": 60,
+  "feature_window": [
+    10,
+    59
+  ],
+  "preprocessing": "log1p fully observed integer infections, float32 before log1p; no reporting rescaling",
+  "training": {
+    "seed": 123,
+    "device": "mps",
+    "max_epochs": 200,
+    "patience": 30,
+    "batch_size": 32,
+    "validation_batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "cpu_threads": 4,
+    "scheduler": {
+      "type": "ReduceLROnPlateau",
+      "factor": 0.5,
+      "patience": 5,
+      "min_lr": 1e-06
+    }
+  },
+  "architecture": {
+    "node_features": 49,
+    "hidden_channels": [
+      128,
+      64,
+      32
+    ],
+    "pooling": "global_mean",
+    "normalization": "BatchNorm1d(32)",
+    "dropout": 0.5,
+    "bottleneck": 8,
+    "output": "log r"
+  },
+  "calibration": {
+    "n_per_r": 120,
+    "split_id": 2,
+    "mean_fixed": true,
+    "encoder_fixed": true,
+    "blr_fixed": true,
+    "objective": "WIS on log r",
+    "levels": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "candidates": [
+      "constant",
+      "adaptive_8_tanh"
+    ],
+    "folds": 5,
+    "fold_grouping": "rank modulo 5 across all grid values",
+    "max_epochs": 1200,
+    "patience": 120,
+    "final_epochs": "Median selected fold epoch for chosen candidate",
+    "seed": 20261112
+  },
+  "independent_test_outbreaks": 0,
+  "boundary_extension": {
+    "added_r": 0.01,
+    "new_grid_index": 21,
+    "existing_grid_indices_unchanged": true,
+    "parent_run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5a_rebuild_r0.025_id1_20261130",
+    "rationale": "User hypothesis: r=0.025 at the lower boundary could limit inference; add one lower fixed candidate value.",
+    "new_fit": 240,
+    "new_validation": 60,
+    "new_calibration": 120,
+    "existing_simulations_reused": true,
+    "warning_for_interpretation": "Both training support and patience differ from the previous run; differences cannot be attributed to the boundary alone."
+  },
+  "target_sha256": "671c2b0af08135ec15124ffb2e5082286bb1f3b7806c2d0e3a76d3ab903f50fd",
+  "historical_reference": {
+    "checkpoint": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/fig5_a(cluster)/det_r-0.025.pt",
+    "checkpoint_sha256": "475a84e6d2b4bca6b376f7882ecc7543251c23298ec0197145985c4124ef910b",
+    "csv": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review/fig5a_clean_build/results_cluster_final/fig5a_r0.025_1.csv",
+    "median": 0.03363
+  },
+  "reused_source_run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r0.025_id1_rmin0.01_pat30_20261130",
+  "reused_feature_cache": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r0.025_id1_rmin0.01_pat30_20261130/data/features_log1p.npy",
+  "previous_60_validation_results_superseded": true,
+  "excluded_dispersion": 0.01,
+  "data_regeneration": false,
+  "project_root": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review",
+  "parent_method_run": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/_archive/fig5a_validation60_superseded_20261202/fig5a_rebuild_r0.025_id1_rmin0.01_pat30_20261130"
+}

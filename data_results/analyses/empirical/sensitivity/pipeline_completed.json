@@ -1,0 +1,16 @@
+{
+  "artifacts_sha256": {
+    "calibration_metrics.csv": "2d5f956394c0009c37af7667fda061baa6e2cede203bbae7c18a12b6f4b90582",
+    "conditional_coverage95.csv": "13e8df4ad4800a23a0e6869ded234d13a323792657cd7bd5d8978d21385c28ca",
+    "coverage_curves.csv": "5c3e9641b450952e4f7bd19e99739616ffa83813221e2de012ac57098499ca58",
+    "si_conditional_coverage95.pdf": "0407b1faa5d55f450c868d7b3bcfaaec3aa03d70305daa5b87bea31655c5b2e5",
+    "si_conditional_coverage95.png": "d148842960137a1cecdfe9eea779ef5b2c1a996b2bb5e55553fc81005e1da3fb",
+    "si_coverage_curves.pdf": "02c85d4a1b6c1ee345036fdea2c81b682c7f101cd25cfbcaaf33c924b6980b5d",
+    "si_coverage_curves.png": "230707d566ac0f6097434da491544af2f7a5c9aa314a32bacbbe8c9dc1d9f176",
+    "summary.json": "3c5900c276a5dec4d0c212f27697a2e41d513134f6544ba59ff6844ae9d69a4f",
+    "table_s3_wis_fresh_heads.csv": "796dfbeeba1aaa19c23872256cf88a90caaf39c292ee4ec3a692413d5503fdf5"
+  },
+  "completed": true,
+  "main_predictor_preserved": true,
+  "n_fresh_sensitivity_heads": 5
+}

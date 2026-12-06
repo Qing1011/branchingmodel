@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "n_rows": 2,
+  "n_columns": 7,
+  "n_panels": 14,
+  "n_coverage_values": 154,
+  "row_a": "current Fig. 5a",
+  "row_b": "current Fig. 5b",
+  "wis_only": true,
+  "pooled_encoder_panel": false,
+  "latest_two_fig5a_rebuilds_included": true,
+  "colors_match_main_figure": true,
+  "no_new_simulations": true,
+  "no_model_fitting": true,
+  "all_source_hashes_unchanged": true,
+  "all_coverage_values_match_sources_exactly": true,
+  "all_selected_fold_wis_scores_replayed": true,
+  "visual_QA_passed": true,
+  "visual_QA_notes": "Updated PDF rendered and inspected: annotations removed; legend and caption contain no WIS; all panels and labels legible, with no clipping.",
+  "png_pixels": [
+    4200,
+    1680
+  ],
+  "pdf_page_points": [
+    1008,
+    403.2
+  ],
+  "artifacts": {
+    "README.md": "6b6d9902d0eaf61c558664ae520aa27481a7426bf86401afe378693120ae7033",
+    "code/build_calibration.py": "3ad0bb0623cc15e3e64dff884ec5f427d432ead9496437fb12f7683aed01f2a7",
+    "results/source_provenance.json": "04e8ab99b12c28fec3ca3500d7fcf21aedec2879f160796c575965d032a0dc25",
+    "results/fig5_wis_calibration_2x7.pdf": "b384e5014e172cd1dd9877090d0ba15d97de9d47fce966e85f1e500ed2108880",
+    "results/caption.txt": "ecb05f101b8bfad77096d6f59abfccac85106abf8a3f26c5425e523a8f42593d",
+    "results/fig5_wis_calibration_2x7.png": "07579b00c506b1edb884d9e92579f7b5c2fab8f3b6deac572f051a93f6a856bb",
+    "results/fig5_wis_calibration_2x7.svg": "2bc8f6695722e102224b8c114c53e739dddb5bd7446ce9da3fd339676a622177",
+    "results/coverage_curves.csv": "7411e8919651ac985e326ab73af1bd28a4acbd642f4bb07a562279f188399750",
+    "results/panel_summary.csv": "da7da3db4bfb8e81b204014161e38419bf2dea0ce02abc30cb7a0735230412bb",
+    "results/qa/fig5_wis_calibration_2x7_pdf.png": "c0a9a9c72edb9cc7e73274dbd2cf3ac6e131216decaa75fb1ba7822d689c7847",
+    "inputs/current_fig5_sources.csv": "d0b09c0f49a2aef0bbe1571b20a0072f2e32dec768b321665e7f9254016db5cc"
+  },
+  "coverage_annotations_shown": false,
+  "method_name_in_legend": false,
+  "method_name_in_caption": false,
+  "scientific_data_unchanged": true,
+  "protected_scientific_files": {
+    "results/coverage_curves.csv": "7411e8919651ac985e326ab73af1bd28a4acbd642f4bb07a562279f188399750",
+    "results/panel_summary.csv": "da7da3db4bfb8e81b204014161e38419bf2dea0ce02abc30cb7a0735230412bb",
+    "inputs/current_fig5_sources.csv": "d0b09c0f49a2aef0bbe1571b20a0072f2e32dec768b321665e7f9254016db5cc"
+  }
+}

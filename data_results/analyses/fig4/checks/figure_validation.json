@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "png": "fig4_calibration_comparison_test200.png",
+      "dimensions": [
+        3168,
+        2544
+      ],
+      "pdf": "fig4_calibration_comparison_test200.pdf",
+      "pdf_pages": 1
+    },
+    {
+      "png": "fig4_calibration_temperature120_test200.png",
+      "dimensions": [
+        3168,
+        1680
+      ],
+      "pdf": "fig4_calibration_temperature120_test200.pdf",
+      "pdf_pages": 1
+    },
+    {
+      "png": "fig4_calibration_wis120_test200.png",
+      "dimensions": [
+        3168,
+        1416
+      ],
+      "pdf": "fig4_calibration_wis120_test200.pdf",
+      "pdf_pages": 1
+    }
+  ],
+  "visual_inspection": "Compact WIS-only figure; all panels, axes, colorbar and ideal-calibration key visible without clipping",
+  "all_passed": true,
+  "curve_line_width_pt": 0.8,
+  "marker_size_pt": 4,
+  "outputs_sha256": {
+    "fig4_calibration_temperature120_test200.png": "64d03267ed407deeeceaf095f6bb9b19d7aee60552cc882891a9c40745d1c743",
+    "fig4_calibration_temperature120_test200.pdf": "1f555631e76c7d2117e82d371f49bcbe3da8cd75417cffea96e64be88bd7bf5d",
+    "fig4_calibration_wis120_test200.png": "3764151657ecbfa6c701b847d249499097ae6da3a9299b76da5da7b18fb38572",
+    "fig4_calibration_wis120_test200.pdf": "31f2ff1b2df1d2eacd109567924a5a3ad9ae15575968643d7a8d81c9cd77018b",
+    "fig4_calibration_comparison_test200.png": "c16b5e0bcfd1dd63d960bc0029c614fd477d32e402f5f401bd7e083b3cd518a9",
+    "fig4_calibration_comparison_test200.pdf": "0856ff9229afc4371098a8838e9e759e9b581939dca4c86b2c31360e08abf8e5"
+  },
+  "wis_only_title_removed": true,
+  "wis_only_subtitle_removed": true,
+  "wis_only_gray_note_removed": true
+}

@@ -1,0 +1,64 @@
+{
+  "blr": {
+    "Sigma": [
+      [
+        0.7678807786993714,
+        -0.33059547420679664
+      ],
+      [
+        -0.33059547420679664,
+        1.8534909964790385
+      ]
+    ],
+    "T_cal": [
+      0.9706077239165134,
+      0.9706077239165134
+    ],
+    "a": [
+      0.015103424778855871,
+      0.03600393094360989
+    ],
+    "alpha": 4.461806743557925,
+    "b": [
+      1.0073992007057972,
+      0.9968128576934021
+    ],
+    "epi_median": 0.001290489769899929,
+    "rho": -0.27711163782283404
+  },
+  "heldout": {
+    "n": 1260,
+    "r2": {
+      "r_post": 0.5109128198748885,
+      "r_pre": 0.7937536141611834
+    }
+  },
+  "prior": {
+    "asymmetric": false,
+    "prior_p_post_gt_pre": 0.5000000000000001,
+    "r_post": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    },
+    "r_pre": {
+      "r_hi": 20.0,
+      "r_lo": 0.025,
+      "sd_logr": 1.9296811901986037
+    }
+  },
+  "run": {
+    "T_window": 56,
+    "amp": true,
+    "ckpt": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/sources/checkpoints/det_tv_jhu56_seedc_x2458_m10_tau0_a006_0125_ixreport_r20.pt",
+    "device": "mps",
+    "host": "Qings-Mac-Studio.local",
+    "tau": 21
+  },
+  "uncertainty": {
+    "calibration_bundle": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12626485/head/calibration.npz",
+    "frozen_head": "/Users/qing/Library/CloudStorage/OneDrive-ColumbiaUniversityIrvingMedicalCenter/0_branching_model_review/communications medicine review_R2/realworld_wis/si_sensitivity_20261201/fresh_head_refit_20261202/arms/12626485/head/frozen_head.json",
+    "method": "temperature_export",
+    "predictor_id": "947bd7445c9ff4427c1153e7d2d5a3f715ddc27e7fbe6037c3e66a125076d4c3"
+  }
+}

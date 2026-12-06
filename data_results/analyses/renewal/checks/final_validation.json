@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "n_calibration": 2520,
+  "n_comparison_test": 400,
+  "interval_coverage_and_Wilson_checks": 198,
+  "WIS_scores_independently_recomputed": true,
+  "saved_calibrator_replayed_exactly": true,
+  "frozen_means_unchanged": true,
+  "archived_point_estimates_preserved_in_figure": true,
+  "comparator_results_unchanged": true,
+  "all_plotted_bars_recomputed": true,
+  "test_labels_not_used_for_calibration_selection": true,
+  "source_and_frozen_model_hashes_verified": true,
+  "summary": [
+    {
+      "method": "temperature",
+      "n": 400,
+      "wis_log": 0.08932441902137647,
+      "coverage95": 0.9625,
+      "wilson95": [
+        0.9390561575554867,
+        0.9771449701852891
+      ]
+    },
+    {
+      "method": "wis",
+      "n": 400,
+      "wis_log": 0.08612832511927639,
+      "coverage95": 0.945,
+      "wilson95": [
+        0.9181325521920267,
+        0.9634015058504493
+      ]
+    }
+  ],
+  "delivered": {
+    "outputs/renewal_benchmark_wis_01a22fe9/renewal_comparison_WIS.png": "e7ad5fb08e37f89b4a3c8756f7a999dbd87038ab684aa70ffa5ebacf8accca40",
+    "outputs/renewal_benchmark_wis_01a22fe9/renewal_comparison_WIS.pdf": "453532d7faa9e8ab3190e7a8d54b379e660f3d3f8ef2be1e32064ea75282367b"
+  },
+  "display_note": "Original seven-category layout retained; r=0.286 is evaluated in the 400-outbreak report but omitted from the figure because it is near 0.3."
+}

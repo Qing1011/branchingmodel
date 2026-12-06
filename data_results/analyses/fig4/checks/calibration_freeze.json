@@ -1,0 +1,13 @@
+{
+  "calibrators_frozen_at_utc": "2026-11-12T13:33:42Z",
+  "new_test_predictions_used_for_selection": false,
+  "files": {
+    "results/calibrators/wis_R0-1.5.json": "3b1b83cd058aa0b97cb0505034fe2a2b21a61b9d3948d434a7da0890357ef66d",
+    "results/calibrators/wis_R0-1.5.pt": "59f300437df980d6154992b961880e2b667b25cc969d8317453ba4ec43f17f6a",
+    "results/calibrators/wis_R0-2.5.json": "3c85600c503049de947e2ad96336d53437b10d6375e986429c7c9aabbb2a9258",
+    "results/calibrators/wis_R0-2.5.pt": "07445884b05c5d04fa38f16e2d4cc59b1246eb1f45b9aa870ee9109729ff2832",
+    "results/calibrators/wis_R0-5.5.json": "7f9e914dd36bb7254d6b1808047dbc84fd4f8ff4ab9e6a01449e05635afb15cb",
+    "results/calibrators/wis_R0-5.5.pt": "f020b6029499d23918f66135492de651b2a0af91c9bc4a1b80af6c4d50528049"
+  },
+  "development_summary_sha256": "8999ae477f6ac4b32f978dc2960427e82e11c6067a07ed106276dc403f153b76"
+}
