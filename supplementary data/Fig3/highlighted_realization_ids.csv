@@ -1,0 +1,5 @@
+R0,r,highlighted_realization_id,selection_method,day60_infected_counties,artwork_match_rank,artwork_match_mean_RGB_distance,second_best_mean_RGB_distance
+2.5,20,141,"lower_median_rank_by_day60_infected_counties; np.argsort, index149 of300",67,1,13.58924923,28.89264302
+2.5,1,141,"lower_median_rank_by_day60_infected_counties; np.argsort, index149 of300",63,1,25.88750347,63.52797685
+2.5,0.1,258,"lower_median_rank_by_day60_infected_counties; np.argsort, index149 of300",56,1,0,5.089210322
+2.5,0.025,91,"lower_median_rank_by_day60_infected_counties; np.argsort, index149 of300",48,1,0,29.33565294

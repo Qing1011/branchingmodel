@@ -1,0 +1,2 @@
+true_r,es,r_hat,lo,hi,noise,T_raw,heldout_rmse,heldout_r2,covers
+0.025,1,0.03778,0.00763,0.18709,0.73256,1.11285,0.75817,0.85708,1

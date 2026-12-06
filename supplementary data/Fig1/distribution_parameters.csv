@@ -1,0 +1,10 @@
+variable,distribution,parameter,value,unit
+Z,Gamma,shape,3,dimensionless
+Z,Gamma,scale,1,days
+D,Gamma,shape,5,dimensionless
+D,Gamma,scale,1,days
+V,Uniform,lower_bound,0,dimensionless
+V,Uniform,upper_bound,1,dimensionless
+tau=Z+V*D,implied,mean,5.5,days
+tau=Z+V*D,implied,variance,6.75,days_squared
+tau=Z+V*D,implied,standard_deviation,2.598076211353316,days

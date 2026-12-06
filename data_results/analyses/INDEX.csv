@@ -1,0 +1,5 @@
+analysis,used_for,results,models,description
+fig4,Main Fig4; SI FigS3,predictions/,../encoders_calibrators/fig4,Fixed-R0 inference and current WIS test results
+fig5,Main Fig5; SI FigS5-S6,predictions.csv; panel_a/; panel_b/; calibration_diagnostics/,../encoders_calibrators/fig5,One consolidated Fig5 analysis; fourteen primary contexts
+empirical,Main empirical inference; SI TableS3,main/; sensitivity/,../encoders_calibrators/empirical,Main and five sensitivity heads with joint uncertainty
+renewal,SI FigS10,predictions/,../encoders_calibrators/renewal,Renewal benchmark with WIS calibration
